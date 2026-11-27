@@ -1906,4 +1906,132 @@ blockquote {
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
   }
+
+  html.has-reveal [data-reveal] {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
+/* ==========================================================================
+   Motion & Scroll Reveal Animations
+   ========================================================================== */
+
+@keyframes heroFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes heroImageSettle {
+  from {
+    opacity: 0;
+    transform: scale(1.045);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes dropdownIn {
+  from {
+    opacity: 0;
+    transform: translateY(-6px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes fadeSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes telematicsPulse {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 0.9;
+  }
+  50% {
+    transform: scale(1.42);
+    opacity: 0.25;
+  }
+}
+
+@keyframes quoteSwap {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero-title {
+  animation: heroFadeUp 0.68s var(--ease) both;
+}
+
+.hero-subtitle {
+  animation: heroFadeUp 0.68s var(--ease) 0.1s both;
+}
+
+.hero-media img {
+  animation: heroImageSettle 1.05s var(--ease) 0.12s both;
+}
+
+.dropdown-menu.is-open {
+  animation: dropdownIn 0.18s var(--ease) both;
+}
+
+.faq-panel:not([hidden]) {
+  animation: fadeSlideIn 0.22s var(--ease) both;
+}
+
+.chart-dot-outer {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: telematicsPulse 2.4s ease-in-out infinite;
+}
+
+.results-quote.is-swapping,
+.results-author.is-swapping {
+  animation: quoteSwap 0.32s var(--ease) both;
+}
+
+.btn:active,
+.case-logo-btn:active {
+  transform: scale(0.98);
+}
+
+/* Progressive scroll-reveal (only hides elements when JS activates has-reveal) */
+html.has-reveal [data-reveal] {
+  opacity: 0;
+  transform: translateY(22px);
+  transition:
+    opacity 0.68s var(--ease) var(--reveal-delay, 0ms),
+    transform 0.68s var(--ease) var(--reveal-delay, 0ms);
+  will-change: opacity, transform;
+}
+
+html.has-reveal [data-reveal].is-revealed {
+  opacity: 1;
+  transform: translateY(0);
+  will-change: auto;
 }

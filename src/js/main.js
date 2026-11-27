@@ -390,7 +390,32 @@
   /* -----------------------------------------------------------------------
    * Results Case Studies & SVG Area Chart
    * ----------------------------------------------------------------------- */
-  function renderCaseStudy() {
+  function animateCaseChart() {
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const pathEl = document.getElementById("case-chart-path");
+    const quoteEl = document.querySelector(".results-quote");
+    const authorWrap = document.querySelector(".results-author");
+
+    if (pathEl && typeof pathEl.getTotalLength === "function") {
+      const len = pathEl.getTotalLength();
+      pathEl.style.transition = "none";
+      pathEl.style.strokeDasharray = `${len}`;
+      pathEl.style.strokeDashoffset = `${len}`;
+      pathEl.getBoundingClientRect();
+      pathEl.style.transition =
+        "stroke-dashoffset 0.85s cubic-bezier(0.22, 1, 0.36, 1)";
+      pathEl.style.strokeDashoffset = "0";
+    }
+
+    [quoteEl, authorWrap].forEach((el) => {
+      if (!el) return;
+      el.classList.remove("is-swapping");
+      void el.offsetWidth;
+      el.classList.add("is-swapping");
+    });
+  }
+
+  function renderCaseStudy(shouldAnimate = false) {
     const id = CASE_STUDIES[state.activeCaseId] ? state.activeCaseId : "scan";
     const meta = CASE_STUDIES[id];
     const base = `results.cases.${id}`;
@@ -436,6 +461,10 @@
       endLabelEl.setAttribute("y", String(meta.endLabelY));
       endLabelEl.textContent = tr(`${base}.endLabel`, "73%");
     }
+
+    if (shouldAnimate) {
+      animateCaseChart();
+    }
   }
 
   function bindCaseStudies() {
@@ -444,7 +473,7 @@
         const id = btn.getAttribute("data-case-id");
         if (!id || !CASE_STUDIES[id]) return;
         state.activeCaseId = id;
-        renderCaseStudy();
+        renderCaseStudy(true);
       });
     });
   }
@@ -973,6 +1002,94 @@
     });
   }
 
+  /* -----------------------------------------------------------------------
+   * Scroll Reveal, Stat Count-Up & Chart Entrance Animations
+   * ----------------------------------------------------------------------- */
+  function animateStatValue(el) {
+    const raw = (el.textContent || "").trim();
+    const match = raw.match(/^(\d+)(.*)$/);
+    if (!match) return;
+    const target = Number(match[1]);
+    const suffix = match[2] || "";
+    const duration = 760;
+    const start = performance.now();
+
+    const step = (now) => {
+      const progress = Math.min((now - start) / duration, 1);
+      const eased = 1 - Math.pow(1 - progress, 3);
+      el.textContent = `${Math.round(target * eased)}${suffix}`;
+      if (progress < 1) {
+        requestAnimationFrame(step);
+      } else {
+        el.textContent = `${target}${suffix}`;
+      }
+    };
+    requestAnimationFrame(step);
+  }
+
+  function bindAnimations() {
+    if (
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches ||
+      !("IntersectionObserver" in window)
+    ) {
+      return;
+    }
+
+    document.documentElement.classList.add("has-reveal");
+
+    const groups = [
+      { selector: ".section-header", stagger: 0 },
+      { selector: ".benefit-card", stagger: 90 },
+      { selector: ".capabilities-copy", stagger: 0 },
+      { selector: ".results-card", stagger: 0 },
+      { selector: ".case-switcher", stagger: 80 },
+      { selector: ".compat-title", stagger: 0 },
+      { selector: ".compat-item", stagger: 75 },
+      { selector: ".compat-media", stagger: 120 },
+      { selector: ".news-card", stagger: 90 },
+      { selector: ".news-actions", stagger: 80 },
+      { selector: ".faq-title, .faq-helper", stagger: 70 },
+      { selector: ".faq-item", stagger: 45 },
+      { selector: ".cta-banner", stagger: 0 },
+    ];
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          const el = entry.target;
+          el.classList.add("is-revealed");
+
+          if (el.classList.contains("benefit-card")) {
+            const statEl = el.querySelector(".benefit-stat");
+            if (statEl && !statEl.dataset.counted) {
+              statEl.dataset.counted = "1";
+              animateStatValue(statEl);
+            }
+          }
+
+          if (el.classList.contains("results-card") && !el.dataset.drawn) {
+            el.dataset.drawn = "1";
+            animateCaseChart();
+          }
+
+          observer.unobserve(el);
+        });
+      },
+      { threshold: 0.12, rootMargin: "0px 0px -36px 0px" },
+    );
+
+    groups.forEach(({ selector, stagger }) => {
+      document.querySelectorAll(selector).forEach((el, idx) => {
+        el.setAttribute("data-reveal", "");
+        if (stagger > 0) {
+          el.style.setProperty("--reveal-delay", `${Math.min(idx * stagger, 360)}ms`);
+        }
+        observer.observe(el);
+      });
+    });
+  }
+
   async function bootstrap() {
     bindDropdowns();
     bindNavigationAndScroll();
@@ -1005,6 +1122,8 @@
       renderCaseStudy();
       renderNewsGrid();
     }
+
+    bindAnimations();
   }
 
   document.addEventListener("DOMContentLoaded", bootstrap);
