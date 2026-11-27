@@ -1,0 +1,323 @@
+{
+  "meta": {
+    "title": "CoderaFleet | Kiểm Soát Đội Xe Toàn Diện Hơn Bao Giờ Hết",
+    "description": "Theo dõi thời gian thực, phân tích chuyên sâu và quản lý vận hành liền mạch — tất cả trên một nền tảng quản lý đội xe mạnh mẽ."
+  },
+  "theme": {
+    "light": "Sáng",
+    "dark": "Tối",
+    "switchToDark": "Chuyển sang giao diện tối",
+    "switchToLight": "Chuyển sang giao diện sáng"
+  },
+  "nav": {
+    "skip": "Chuyển đến nội dung chính",
+    "solutions": "Giải pháp",
+    "products": "Sản phẩm",
+    "about": "Giới thiệu",
+    "demo": "Đặt lịch Demo",
+    "menuOpen": "Mở menu điều hướng",
+    "menuClose": "Đóng menu điều hướng",
+    "dropdown": {
+      "capabilities": "Năng lực đội xe",
+      "results": "Kết quả khách hàng",
+      "compatibility": "Tích hợp & API",
+      "benefits": "Hiệu quả kinh doanh",
+      "news": "Tin tức & Cập nhật",
+      "faq": "Câu hỏi thường gặp"
+    }
+  },
+  "hero": {
+    "titleLine1": "Kiểm soát đội xe",
+    "titleLine2": "toàn diện hơn bao giờ hết.",
+    "subtitle": "Theo dõi thời gian thực, phân tích chuyên sâu và quản lý vận hành liền mạch — tất cả trên một nền tảng mạnh mẽ."
+  },
+  "benefits": {
+    "title": "Hiệu quả thiết thực cho doanh nghiệp.",
+    "subtitle": "Công nghệ của chúng tôi nâng cao hiệu suất kinh doanh và an toàn cho tài xế.",
+    "cards": [
+      {
+        "tag": "Tiết kiệm thời gian",
+        "stat": "20%",
+        "label": "giảm tác vụ thủ công",
+        "desc": "Tự động hóa quy trình giúp bạn tập trung vào các nhiệm vụ quan trọng hơn."
+      },
+      {
+        "tag": "An toàn",
+        "stat": "50%",
+        "label": "giảm tai nạn giao thông.",
+        "desc": "Phân tích hành vi lái xe giúp cải thiện an toàn trên mọi tuyến đường."
+      },
+      {
+        "tag": "Nâng cao hiệu suất",
+        "stat": "30%",
+        "label": "giảm chi phí nhiên liệu.",
+        "desc": "Tối ưu hóa lộ trình giúp tiết kiệm tới một phần ba lượng nhiên liệu tiêu thụ."
+      }
+    ]
+  },
+  "capabilities": {
+    "part1": "Giải pháp quản lý đội xe của chúng tôi bao gồm",
+    "part2": "để cập nhật theo thời gian thực cùng công cụ",
+    "part3": "nhằm ngăn ngừa sự cố hỏng hóc. Tinh gọn vận hành với",
+    "part4": "và đảm bảo",
+    "part5": ". Bên cạnh đó, chúng tôi hỗ trợ",
+    "part6": ", tối ưu chi phí thông qua",
+    "showMore": "Xem thêm",
+    "items": {
+      "tracking": {
+        "label": "theo dõi phương tiện",
+        "desc": "Giám sát xe tải, xe van, ô tô, rơ-moóc và tài sản theo thời gian thực qua GPS."
+      },
+      "maintenance": {
+        "label": "bảo trì dự đoán",
+        "desc": "Tự động lên lịch bảo dưỡng và phát hiện sớm lỗi động cơ để ngăn chặn hỏng hóc tốn kém dọc đường."
+      },
+      "workflow": {
+        "label": "quản lý quy trình",
+        "desc": "Điều phối công việc, tối ưu lộ trình đa điểm và ghi nhận bằng chứng giao hàng tức thì."
+      },
+      "compliance": {
+        "label": "tuân thủ quy định",
+        "desc": "Luôn sẵn sàng thanh tra với nhật ký ELD tự động, tải dữ liệu hộp đen từ xa và cảnh báo an toàn."
+      },
+      "sustainability": {
+        "label": "phát triển bền vững và tích hợp xe điện",
+        "desc": "Theo dõi phát thải CO₂, giảm nổ máy chờ và quản lý dung lượng pin cùng lịch sạc xe điện."
+      },
+      "admin": {
+        "label": "quản trị doanh nghiệp",
+        "desc": "Quản lý tập trung thẻ nhiên liệu, hồ sơ tài xế, gia hạn bảo hiểm và báo cáo tổng chi phí vận hành."
+      }
+    }
+  },
+  "results": {
+    "title": "Những kết quả tự lên tiếng.",
+    "subtitle": "Khám phá cách chúng tôi đồng hành cùng doanh nghiệp trên toàn thế giới.",
+    "months": ["Th3", "Th5", "Th7", "Th9"],
+    "cases": {
+      "xpo": {
+        "quoteBefore": "Kể từ khi chuyển đổi điều phối khu vực sang",
+        "brand": "Codera",
+        "quoteMiddle": ", chúng tôi đã hợp nhất lộ trình trực tuyến cho 1.400 xe tải. Sau sáu tháng, các trung tâm vận tải đã",
+        "highlight": "giảm 22% nhiên liệu lãng phí khi chạy không tải.",
+        "author": "Marcus Lindqvist",
+        "role": "Phó Chủ tịch Vận hành Đội xe, XPO Logistics",
+        "endLabel": "78%"
+      },
+      "scan": {
+        "quoteBefore": "Từ khi triển khai hệ thống viễn thông vận tải của",
+        "brand": "Codera",
+        "quoteMiddle": ", đội xe của chúng tôi đã đạt đến một tầm hiệu suất hoàn toàn mới. Trong sáu tháng, chúng tôi đã",
+        "highlight": "giảm 27% chi phí vận hành.",
+        "author": "James Anderson",
+        "role": "Giám đốc Vận hành (COO), Scan Global Logistics",
+        "endLabel": "73%"
+      },
+      "fedex": {
+        "quoteBefore": "Với chẩn đoán dự đoán từ",
+        "brand": "Codera",
+        "quoteMiddle": ", đội xe đường dài của chúng tôi luôn vận hành đúng lịch trình mỗi tuần. Qua hai quý, chúng tôi đã",
+        "highlight": "giảm 34% thời gian dừng xe ngoài kế hoạch.",
+        "author": "Elena Rostova",
+        "role": "Giám đốc Viễn thông Vận tải Đường dài, FedEx",
+        "endLabel": "66%"
+      },
+      "amazon": {
+        "quoteBefore": "Triển khai huấn luyện lái xe trực tiếp cùng",
+        "brand": "Codera",
+        "quoteMiddle": " đã thay đổi toàn diện mức độ an toàn tại các trạm giao hàng chặng cuối. Trong sáu tháng, chúng tôi đã",
+        "highlight": "giảm 41% sự cố mất an toàn.",
+        "author": "David Chen",
+        "role": "Trưởng bộ phận An toàn Đội xe Khu vực, Đối tác Amazon Relay",
+        "endLabel": "59%"
+      },
+      "exxon": {
+        "quoteBefore": "Tích hợp phân tích đội xe tự động từ",
+        "brand": "Codera",
+        "quoteMiddle": " đã loại bỏ việc lập báo cáo tuân thủ thủ công giữa các khu vực. Trong nửa năm, chúng tôi đã",
+        "highlight": "cắt giảm 19% tổng chi phí vận hành.",
+        "author": "Sarah Mitchell",
+        "role": "Trưởng phòng Tuân thủ Logistics, ExxonMobil",
+        "endLabel": "81%"
+      }
+    }
+  },
+  "compatibility": {
+    "title": "Tương thích với doanh nghiệp của bạn.",
+    "items": [
+      {
+        "title": "Tích hợp đa dạng.",
+        "desc": "Hệ thống hỗ trợ kết nối với các phần mềm quản lý đội xe, kế toán và phân tích hàng đầu như SAP, QuickBooks và Fleetio."
+      },
+      {
+        "title": "Tương thích phần cứng.",
+        "desc": "Hoạt động mượt mà với thiết bị định vị GPS, cảm biến nhiên liệu, thiết bị giám sát hành vi lái xe và phần cứng viễn thông tiêu chuẩn."
+      },
+      {
+        "title": "API cho giải pháp tùy chỉnh.",
+        "desc": "Tận dụng bộ API linh hoạt của chúng tôi để xây dựng giải pháp phù hợp chính xác với nhu cầu riêng của doanh nghiệp."
+      },
+      {
+        "title": "Triển khai nhanh chóng.",
+        "desc": "Quá trình tích hợp chỉ mất vài giờ, giúp bạn bắt đầu tối ưu quy trình vận hành ngay lập tức."
+      }
+    ]
+  },
+  "news": {
+    "title": "Tin tức và cập nhật.",
+    "subtitle": "Cập nhật những công nghệ và xu hướng mới nhất trong lĩnh vực quản lý đội xe.",
+    "subscribe": "Đăng ký nhận tin",
+    "showAll": "Xem tất cả",
+    "showLess": "Thu gọn",
+    "items": [
+      {
+        "title": "Tích hợp với SAP đã hoàn tất và chính thức đi vào vận hành.",
+        "excerpt": "Người dùng nay có thể kết nối Codera với SAP để tổng hợp báo cáo tài chính và vận hành đội xe toàn diện.",
+        "body": "Trình kết nối SAP ERP gốc của Codera giúp đội ngũ tài chính và vận hành loại bỏ hàng giờ đối soát bảng tính mỗi tuần. Mọi giao dịch thẻ nhiên liệu, hóa đơn bảo dưỡng định kỳ và số công-tơ-mét đều tự động hạch toán đúng trung tâm chi phí theo thời gian thực. Nhà quản lý nắm rõ chi phí trên mỗi km theo khu vực trong khi bộ phận kế toán khóa sổ tháng nhanh hơn tới 40%.",
+        "date": "24 Th12"
+      },
+      {
+        "title": "Codera hỗ trợ xe điện và bộ công cụ quản lý đội xe EV.",
+        "excerpt": "Bổ sung bộ tính năng quản lý đội xe điện, bao gồm theo dõi mức pin trực tuyến và hoạch định lộ trình sạc thông minh.",
+        "body": "Chuyển đổi đội xe thương mại sang xe điện không còn phụ thuộc vào phỏng đoán. Codera hiển thị trực tiếp trạng thái pin, quãng đường còn lại và tình trạng trạm sạc tại bãi ngay bên cạnh xe xăng dầu trên cùng một màn hình. Bộ lập lịch tự động tính toán điểm dừng sạc và tải trọng để đảm bảo đúng khung giờ giao hàng đồng thời giảm chi phí năng lượng.",
+        "date": "17 Th12"
+      },
+      {
+        "title": "Công nghệ dữ liệu lớn: Tương lai của tối ưu hóa đội xe.",
+        "excerpt": "Phân tích dữ liệu thời gian thực mở ra cơ hội mới để giảm chi phí và lập lộ trình dự đoán chính xác.",
+        "body": "Đội xe thương mại hiện đại tạo ra hàng nghìn tín hiệu cảm biến mỗi giờ — từ cảnh báo nhiệt độ động cơ, áp suất lốp đến thói quen phanh gấp và tỷ lệ chạy không tải. Hệ thống phân tích của Codera liên kết toàn bộ luồng dữ liệu này để phát hiện dấu hiệu hao mòn trước nhiều tuần, đồng thời hỗ trợ tài xế lái mượt mà hơn nhằm tiết kiệm tới 30% chi phí nhiên liệu.",
+        "date": "14 Th12"
+      },
+      {
+        "title": "Tự động hóa tuân thủ ELD và tải dữ liệu hộp đen từ xa xuyên biên giới.",
+        "excerpt": "Loại bỏ nguy cơ quên tải dữ liệu và vi phạm giờ lái nhờ lịch lưu trữ tự động qua kết nối không dây.",
+        "body": "Quản lý tuân thủ tại nhiều quốc gia trước đây buộc tài xế phải quay về bãi để trích xuất thẻ thủ công. Với quy trình ELD và tải dữ liệu hành trình từ xa của Codera, hồ sơ tài xế và phương tiện được thu thập tự động đúng hạn, kiểm tra sớm nguy cơ vi phạm giờ lái và lưu trữ bảo mật sẵn sàng cho mọi cuộc kiểm tra.",
+        "date": "29 Th11"
+      },
+      {
+        "title": "Xây dựng chương trình an toàn lái xe giúp giảm một nửa sự cố.",
+        "excerpt": "Kết hợp bảng điểm an toàn khách quan với huấn luyện tích cực để bảo vệ tài xế và giảm phí bảo hiểm.",
+        "body": "Các đơn vị vận tải hàng đầu kết hợp phân tích tốc độ, vào cua và mất tập trung thời gian thực của Codera với bảng điểm hàng tuần minh bạch và phản hồi mang tính xây dựng. Trong vòng sáu tháng triển khai, các đội xe ghi nhận mức giảm tới 50% va chạm có thể phòng tránh cùng mức hao mòn lốp và phanh thấp hơn đáng kể.",
+        "date": "18 Th11"
+      },
+      {
+        "title": "Chuẩn mực bảo trì dự đoán cho đội xe giao hàng cường độ cao.",
+        "excerpt": "Ứng dụng mã lỗi động cơ trực tuyến và ngưỡng số km để chủ động lịch xưởng và giữ xe luôn sẵn sàng vận hành.",
+        "body": "Thời gian dừng xe đột xuất là một trong những chi phí ẩn lớn nhất của logistics chặng cuối. Khảo sát thường niên trên 45.000 xe van thương mại cho thấy việc chuyển từ bảo dưỡng theo lịch cố định sang lịch bảo trì dựa trên dữ liệu cảm biến giúp giảm 38% sự cố cứu hộ khẩn cấp và kéo dài vòng đời phương tiện trung bình thêm hơn 14 tháng.",
+        "date": "05 Th11"
+      }
+    ]
+  },
+  "faq": {
+    "title": "Câu hỏi thường gặp.",
+    "helperBefore": "Chưa tìm thấy câu trả lời bạn cần?",
+    "contactLink": "Liên hệ với chúng tôi",
+    "helperAfter": ", đội ngũ sẽ luôn sẵn sàng hỗ trợ!",
+    "items": [
+      {
+        "q": "Tôi có thể bắt đầu sử dụng giải pháp nhanh như thế nào?",
+        "a": "Giải pháp của chúng tôi rất dễ triển khai và có thể vận hành chỉ trong vài ngày, tùy thuộc vào quy mô đội xe và yêu cầu tích hợp hệ thống của bạn."
+      },
+      {
+        "q": "Hệ thống tương thích với những loại phương tiện nào?",
+        "a": "Codera hoạt động trên xe tải nặng, xe van thương mại, đội xe con, rơ-moóc, xe điện và các loại máy móc hạng nặng."
+      },
+      {
+        "q": "Tôi có thể tích hợp hệ thống với phần cứng hiện có không?",
+        "a": "Có. Chúng tôi hỗ trợ hàng trăm thiết bị định vị GPS tiêu chuẩn, thiết bị OBD-II, cảm biến CAN bus và hệ thống camera mà không cần thay thế tốn kém."
+      },
+      {
+        "q": "Tôi truy cập dữ liệu đội xe bằng cách nào?",
+        "a": "Truy cập bản đồ trực tuyến, báo cáo và cảnh báo từ bất kỳ trình duyệt máy tính nào, ứng dụng di động iOS và Android, hoặc qua REST API và webhooks."
+      },
+      {
+        "q": "Các bạn có cung cấp hỗ trợ kỹ thuật không?",
+        "a": "Mọi gói dịch vụ đều bao gồm hỗ trợ kỹ thuật 24/7, chuyên viên triển khai riêng và dịch vụ chẩn đoán phần cứng chủ động."
+      },
+      {
+        "q": "Giải pháp của các bạn giúp cắt giảm chi phí ra sao?",
+        "a": "Tối ưu lộ trình, cảnh báo chạy không tải, huấn luyện tài xế và bảo trì dự đoán phối hợp cùng nhau để giảm chi phí nhiên liệu và hạn chế sửa chữa đột xuất."
+      },
+      {
+        "q": "Dữ liệu của tôi có được bảo mật không?",
+        "a": "Toàn bộ dữ liệu viễn thông đội xe và thông tin doanh nghiệp đều được mã hóa khi truyền tải và lưu trữ bằng TLS 1.3 và AES-256 trên hạ tầng đạt chuẩn SOC 2 Type II."
+      },
+      {
+        "q": "Các bạn có cung cấp bản dùng thử miễn phí không?",
+        "a": "Có, chúng tôi cung cấp chương trình trải nghiệm có hướng dẫn trong 14 ngày để đội ngũ của bạn dùng thử theo dõi trực tuyến, phân tích và tích hợp ERP không ràng buộc."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Nâng cao hiệu suất, cắt giảm chi phí và tăng cường an toàn với giải pháp của Codera.",
+    "demo": "Đặt lịch Demo",
+    "copied": "Đã sao chép email!"
+  },
+  "footer": {
+    "col1": [
+      "Giải pháp",
+      "Dịch vụ",
+      "Sản phẩm",
+      "Khách hàng tiêu biểu",
+      "Bảng giá"
+    ],
+    "col2": [
+      "Về chúng tôi",
+      "Blog",
+      "Tin tức",
+      "Câu hỏi thường gặp",
+      "Hỗ trợ"
+    ],
+    "col3": [
+      "Liên hệ",
+      "Văn phòng"
+    ],
+    "col4": [
+      "Điều khoản dịch vụ",
+      "Chính sách bảo mật",
+      "Chính sách Cookie"
+    ],
+    "copyright": "© 2024 Codera Inc. Bảo lưu mọi quyền."
+  },
+  "modals": {
+    "close": "Đóng hộp thoại",
+    "demo": {
+      "title": "Yêu cầu buổi demo cá nhân hóa",
+      "subtitle": "Khám phá cách Codera giúp giảm chi phí nhiên liệu và tự động hóa vận hành đội xe.",
+      "nameLabel": "Họ và tên",
+      "namePlaceholder": "Nguyễn Minh Anh",
+      "emailLabel": "Email công việc",
+      "emailPlaceholder": "ban@congty.com",
+      "companyLabel": "Công ty",
+      "companyPlaceholder": "Công ty Vận tải Bắc Sao",
+      "fleetLabel": "Quy mô đội xe",
+      "fleetOptions": [
+        "1–25 xe",
+        "26–100 xe",
+        "101–500 xe",
+        "Trên 500 xe"
+      ],
+      "topicLabel": "Trọng tâm quan tâm",
+      "notesLabel": "Ghi chú (không bắt buộc)",
+      "notesPlaceholder": "Chia sẻ mô hình đội xe hiện tại hoặc hệ thống ERP bạn đang sử dụng...",
+      "submit": "Đặt lịch Demo",
+      "validation": {
+        "nameRequired": "Vui lòng nhập họ và tên của bạn.",
+        "emailInvalid": "Vui lòng nhập địa chỉ email công việc hợp lệ.",
+        "companyRequired": "Vui lòng nhập tên công ty của bạn."
+      },
+      "successMessage": "Cảm ơn bạn! Yêu cầu demo của bạn đã được ghi nhận trong phiên xem trước này."
+    },
+    "subscribe": {
+      "title": "Đăng ký nhận tin cập nhật đội xe",
+      "subtitle": "Bản phát hành sản phẩm, cẩm nang xe điện và chuẩn mực ngành gửi hàng tháng.",
+      "emailLabel": "Email công việc",
+      "emailPlaceholder": "ban@congty.com",
+      "submit": "Đăng ký",
+      "validation": {
+        "emailInvalid": "Vui lòng nhập địa chỉ email hợp lệ."
+      },
+      "successMessage": "Đăng ký thành công! Hãy kiểm tra hộp thư cho số bản tin tiếp theo."
+    }
+  }
+}

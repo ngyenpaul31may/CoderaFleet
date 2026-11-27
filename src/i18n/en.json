@@ -1,0 +1,323 @@
+{
+  "meta": {
+    "title": "CoderaFleet | Control Your Fleet Like Never Before",
+    "description": "Real-time tracking, advanced analytics, and seamless management - all in one powerful fleet management platform."
+  },
+  "theme": {
+    "light": "Light",
+    "dark": "Dark",
+    "switchToDark": "Switch to dark theme",
+    "switchToLight": "Switch to light theme"
+  },
+  "nav": {
+    "skip": "Skip to main content",
+    "solutions": "Solutions",
+    "products": "Products",
+    "about": "About",
+    "demo": "Get a Demo",
+    "menuOpen": "Open navigation menu",
+    "menuClose": "Close navigation menu",
+    "dropdown": {
+      "capabilities": "Fleet Capabilities",
+      "results": "Customer Results",
+      "compatibility": "Integrations & API",
+      "benefits": "Business Efficiency",
+      "news": "News & Updates",
+      "faq": "FAQ"
+    }
+  },
+  "hero": {
+    "titleLine1": "Control your fleet",
+    "titleLine2": "like never before.",
+    "subtitle": "Real-time tracking, advanced analytics, and seamless management - all in one powerful platform."
+  },
+  "benefits": {
+    "title": "Useful for business.",
+    "subtitle": "Our technologies enhance business efficiency and driver safety.",
+    "cards": [
+      {
+        "tag": "Time saving",
+        "stat": "20%",
+        "label": "less mundanity",
+        "desc": "Process automation frees you to focus on other tasks."
+      },
+      {
+        "tag": "Safety",
+        "stat": "50%",
+        "label": "fewer accidents.",
+        "desc": "Analyzing driving behavior improves road safety."
+      },
+      {
+        "tag": "Improving efficiency",
+        "stat": "30%",
+        "label": "reduction in fuel costs.",
+        "desc": "Route optimization saves up to a third on fuel."
+      }
+    ]
+  },
+  "capabilities": {
+    "part1": "Our fleet management solutions include",
+    "part2": "for real-time updates and tools for",
+    "part3": "to prevent breakdowns. Streamline operations with",
+    "part4": "and ensure",
+    "part5": ". Additionally, we support",
+    "part6": ", optimizing costs through efficient",
+    "showMore": "Show more",
+    "items": {
+      "tracking": {
+        "label": "vehicle tracking",
+        "desc": "Track your trucks, vans, cars, trailers and assets with GPS."
+      },
+      "maintenance": {
+        "label": "predictive maintenance",
+        "desc": "Automate service schedules and catch engine faults early to prevent costly roadside breakdowns."
+      },
+      "workflow": {
+        "label": "workflow management",
+        "desc": "Dispatch jobs, optimize multi-stop routes, and capture proof of delivery in real time."
+      },
+      "compliance": {
+        "label": "regulatory compliance",
+        "desc": "Stay audit-ready with automated ELD logs, remote tachograph downloads, and safety alerts."
+      },
+      "sustainability": {
+        "label": "sustainability efforts and EV integration",
+        "desc": "Monitor CO₂ emissions, curb idling, and manage electric vehicle battery range and charging."
+      },
+      "admin": {
+        "label": "business administration",
+        "desc": "Centralize fuel cards, driver documents, insurance renewals, and total cost-of-ownership reports."
+      }
+    }
+  },
+  "results": {
+    "title": "Results that speak for themselves.",
+    "subtitle": "Learn how we help companies around the world.",
+    "months": ["March", "May", "Jul", "Sep"],
+    "cases": {
+      "xpo": {
+        "quoteBefore": "Switching our regional dispatch to",
+        "brand": "Codera",
+        "quoteMiddle": " unified live routing across 1,400 trucks. Over six months, our hubs have",
+        "highlight": "cut idle fuel waste by 22%.",
+        "author": "Marcus Lindqvist",
+        "role": "VP of Fleet Operations, XPO Logistics",
+        "endLabel": "78%"
+      },
+      "scan": {
+        "quoteBefore": "Since implementing the telematics system from",
+        "brand": "Codera",
+        "quoteMiddle": ", our fleet has reached an entirely new level of efficiency. Over six months, we have",
+        "highlight": "reduced costs by 27%.",
+        "author": "James Anderson",
+        "role": "Chief Operating Officer, Scan Global Logistics",
+        "endLabel": "73%"
+      },
+      "fedex": {
+        "quoteBefore": "With predictive diagnostics powered by",
+        "brand": "Codera",
+        "quoteMiddle": ", our line-haul fleet stays on schedule every week. Across two quarters, we",
+        "highlight": "lowered unplanned downtime by 34%.",
+        "author": "Elena Rostova",
+        "role": "Director of Line-Haul Telematics, FedEx",
+        "endLabel": "66%"
+      },
+      "amazon": {
+        "quoteBefore": "Deploying live driver coaching with",
+        "brand": "Codera",
+        "quoteMiddle": " transformed safety across our last-mile delivery hubs. Within six months, we",
+        "highlight": "reduced safety incidents by 41%.",
+        "author": "David Chen",
+        "role": "Regional Fleet Safety Lead, Amazon Relay Partner",
+        "endLabel": "59%"
+      },
+      "exxon": {
+        "quoteBefore": "Integrating automated fleet analytics from",
+        "brand": "Codera",
+        "quoteMiddle": " eliminated manual compliance reporting across regions. In half a year, we",
+        "highlight": "trimmed total operating spend by 19%.",
+        "author": "Sarah Mitchell",
+        "role": "Head of Logistics Compliance, ExxonMobil",
+        "endLabel": "81%"
+      }
+    }
+  },
+  "compatibility": {
+    "title": "Compatible with your business.",
+    "items": [
+      {
+        "title": "Wide range of integrations.",
+        "desc": "Our systems support integration with leading software solutions for fleet management, accounting, and analytics, including SAP, QuickBooks, Fleetio."
+      },
+      {
+        "title": "Hardware compatibility.",
+        "desc": "We work with GPS trackers, fuel sensors, driver behavior monitoring devices, and other standard telematics hardware."
+      },
+      {
+        "title": "API for custom solutions.",
+        "desc": "Leverage our flexible API to create a tailored solution that fits your business specific needs."
+      },
+      {
+        "title": "Fast setup.",
+        "desc": "Integration takes just a few hours, allowing you to immediately start optimizing your processes."
+      }
+    ]
+  },
+  "news": {
+    "title": "News and updates.",
+    "subtitle": "Stay up-to-date with the latest developments and innovations in fleet management.",
+    "subscribe": "Subscribe",
+    "showAll": "Show All",
+    "showLess": "Show Less",
+    "items": [
+      {
+        "title": "Integration with SAP is now complete and fully operational.",
+        "excerpt": "Users can now integrate Codera with SAP for comprehensive financial and operational fleet reporting.",
+        "body": "Codera's native SAP ERP connector eliminates hours of weekly spreadsheet reconciliation for finance and fleet operations teams. Every fuel card transaction, preventive service invoice, and vehicle odometer reading flows automatically into the right cost center in real time. Operations leaders gain instant visibility into cost-per-kilometer trends across regions while accounting teams close monthly books up to 40% faster.",
+        "date": "Dec 24"
+      },
+      {
+        "title": "Codera supports electric vehicles and fleet tools.",
+        "excerpt": "We've added tools for managing EV fleets, including battery level monitoring and smart charge routing.",
+        "body": "Transitioning a commercial fleet to electric vehicles no longer requires guesswork. Codera now displays live battery state-of-charge, remaining range, and depot charger availability alongside combustion vehicles in one unified dashboard. Route planners automatically factor in charging stops and payload weights so every delivery window stays reliable while cutting energy spend.",
+        "date": "Dec 17"
+      },
+      {
+        "title": "Big data technology: The future of fleet optimization.",
+        "excerpt": "Real-time data analysis unlocks new opportunities for cost reduction and predictive route planning.",
+        "body": "Modern commercial fleets generate thousands of telemetry signals every hour — from coolant temperature spikes and tire pressure alerts to harsh braking patterns and engine idle ratios. Codera's analytics engine correlates these streams across your entire fleet to surface early wear indicators weeks before a breakdown occurs, while coaching drivers toward smoother habits that cut fuel costs by up to 30%.",
+        "date": "Dec 14"
+      },
+      {
+        "title": "Automating cross-border ELD and remote tachograph compliance.",
+        "excerpt": "Eliminate missed downloads and driver hours violations with scheduled over-the-air compliance archiving.",
+        "body": "Managing compliance across multiple jurisdictions traditionally forced drivers to return to a depot for manual card downloads. With Codera's automated remote tachograph and ELD workflows, driver and vehicle files are captured over the air on schedule, checked for potential hours-of-service infringements, and archived securely for instant roadside or office audits.",
+        "date": "Nov 29"
+      },
+      {
+        "title": "Building a driver safety program that cuts incidents in half.",
+        "excerpt": "Combine objective safety scorecards with positive coaching to protect drivers and lower insurance premiums.",
+        "body": "Leading fleet operators pair Codera's real-time speeding, cornering, and distraction analytics with transparent weekly scorecards and constructive driver feedback. Within six months of rollout, participating fleets report up to 50% fewer preventable collisions alongside measurable reductions in tire and brake wear.",
+        "date": "Nov 18"
+      },
+      {
+        "title": "Predictive maintenance benchmarks for high-mileage delivery vans.",
+        "excerpt": "Use live engine fault codes and mileage thresholds to keep service bays scheduled and vans on route.",
+        "body": "Unplanned downtime is one of the highest hidden costs in last-mile logistics. Our annual benchmark across 45,000 commercial vans shows that shifting from calendar-based servicing to telemetry-driven maintenance schedules reduces emergency towing events by 38% and extends average vehicle lifecycle by more than 14 months.",
+        "date": "Nov 05"
+      }
+    ]
+  },
+  "faq": {
+    "title": "Frequently Asked Questions.",
+    "helperBefore": "Didn't find an answer to your question?",
+    "contactLink": "Contact us",
+    "helperAfter": ", and we'll be happy to help!",
+    "items": [
+      {
+        "q": "How quickly can I start using your solutions?",
+        "a": "Our solutions are easy to implement and can be up and running in just a few days, depending on your fleet size and system integration needs."
+      },
+      {
+        "q": "Which types of vehicles are compatible with your system?",
+        "a": "Codera works across heavy-duty trucks, commercial vans, passenger fleets, trailers, electric vehicles, and heavy machinery."
+      },
+      {
+        "q": "Can I integrate your systems with existing hardware?",
+        "a": "Yes. We support hundreds of industry-standard GPS trackers, OBD-II devices, CAN bus sensors, and camera systems without costly rip-and-replace upgrades."
+      },
+      {
+        "q": "How can I access fleet data?",
+        "a": "Access real-time maps, reports, and alerts from any desktop browser, our iOS and Android mobile apps, or via our REST API and webhooks."
+      },
+      {
+        "q": "Do you provide technical support?",
+        "a": "Every subscription includes 24/7 technical support, dedicated onboarding specialists, and proactive hardware diagnostics."
+      },
+      {
+        "q": "How do your solutions help reduce costs?",
+        "a": "Route optimization, idle-time alerts, driver coaching, and predictive maintenance work together to lower fuel spend and prevent expensive roadside repairs."
+      },
+      {
+        "q": "Are my data secure?",
+        "a": "All fleet telemetry and company data are encrypted in transit and at rest with TLS 1.3 and AES-256 inside SOC 2 Type II certified infrastructure."
+      },
+      {
+        "q": "Do you offer a free trial?",
+        "a": "Yes, we provide a guided 14-day pilot program so your team can test live tracking, analytics, and ERP integrations with zero obligation."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Increase efficiency, reduce costs, and enhance safety with Codera's solutions.",
+    "demo": "Get a Demo",
+    "copied": "Email copied!"
+  },
+  "footer": {
+    "col1": [
+      "Solutions",
+      "Services",
+      "Products",
+      "Case Studies",
+      "Pricing"
+    ],
+    "col2": [
+      "About Us",
+      "Blog",
+      "News",
+      "FAQ",
+      "Support"
+    ],
+    "col3": [
+      "Contact Us",
+      "Locations"
+    ],
+    "col4": [
+      "Terms of Service",
+      "Privacy Policy",
+      "Cookies Policy"
+    ],
+    "copyright": "© 2024 Codera Inc. All rights reserved."
+  },
+  "modals": {
+    "close": "Close modal",
+    "demo": {
+      "title": "Request a personalized demo",
+      "subtitle": "See how Codera can lower fuel costs and automate fleet operations.",
+      "nameLabel": "Full name",
+      "namePlaceholder": "Alex Morgan",
+      "emailLabel": "Work email",
+      "emailPlaceholder": "alex@company.com",
+      "companyLabel": "Company",
+      "companyPlaceholder": "Northstar Logistics",
+      "fleetLabel": "Fleet size",
+      "fleetOptions": [
+        "1–25 vehicles",
+        "26–100 vehicles",
+        "101–500 vehicles",
+        "500+ vehicles"
+      ],
+      "topicLabel": "Primary focus",
+      "notesLabel": "Notes (optional)",
+      "notesPlaceholder": "Tell us about your current fleet setup or ERP tools...",
+      "submit": "Request Demo",
+      "validation": {
+        "nameRequired": "Please enter your full name.",
+        "emailInvalid": "Please enter a valid work email address.",
+        "companyRequired": "Please enter your company name."
+      },
+      "successMessage": "Thank you! Your demo request has been recorded in this preview session."
+    },
+    "subscribe": {
+      "title": "Subscribe to fleet updates",
+      "subtitle": "Product releases, EV guides, and telematics benchmarks delivered monthly.",
+      "emailLabel": "Work email",
+      "emailPlaceholder": "you@company.com",
+      "submit": "Subscribe",
+      "validation": {
+        "emailInvalid": "Please enter a valid email address."
+      },
+      "successMessage": "You're subscribed! Watch your inbox for our next fleet update."
+    }
+  }
+}

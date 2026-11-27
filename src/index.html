@@ -1,0 +1,1850 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Codera | Control your fleet like never before.</title>
+    <meta
+      name="description"
+      content="Real-time tracking, advanced analytics, and seamless management - all in one powerful fleet management platform."
+    />
+    <meta
+      property="og:title"
+      content="Codera | Control your fleet like never before."
+    />
+    <meta
+      property="og:description"
+      content="Real-time tracking, advanced analytics, and seamless management - all in one powerful fleet management platform."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="assets/images/hero-truck.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="icon" href="favicon.ico" sizes="any" />
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
+    <script>
+      (() => {
+        try {
+          const saved = localStorage.getItem("codera_theme");
+          const theme = saved === "light" || saved === "dark" ? saved : "light";
+          document.documentElement.dataset.theme = theme;
+          document.documentElement.style.colorScheme = theme;
+        } catch {}
+      })();
+    </script>
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/i18n.js" defer></script>
+    <script src="js/theme.js" defer></script>
+    <script src="js/main.js" defer></script>
+  </head>
+  <body>
+    <a href="#main-content" class="skip-link" data-i18n="nav.skip">
+      Skip to main content
+    </a>
+
+    <!-- ===================================================================
+         1. Header & Navigation
+         =================================================================== -->
+    <header class="site-header" id="site-header">
+      <div class="container header-inner">
+        <nav class="header-nav" aria-label="Primary navigation">
+          <div class="nav-dropdown">
+            <button
+              type="button"
+              class="nav-link nav-dropdown-trigger"
+              data-dropdown-toggle="solutions"
+              aria-expanded="false"
+              aria-controls="dropdown-solutions"
+            >
+              <span data-i18n="nav.solutions">Solutions</span>
+              <svg
+                class="chevron-icon"
+                width="12"
+                height="12"
+                viewBox="0 0 12 12"
+                fill="none"
+                aria-hidden="true"
+              >
+                <path
+                  d="M3 4.5L6 7.5L9 4.5"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </button>
+            <div class="dropdown-menu" id="dropdown-solutions" hidden>
+              <a
+                href="#capabilities"
+                class="dropdown-item"
+                data-i18n="nav.dropdown.capabilities"
+              >
+                Fleet Capabilities
+              </a>
+              <a
+                href="#results"
+                class="dropdown-item"
+                data-i18n="nav.dropdown.results"
+              >
+                Customer Results
+              </a>
+              <a
+                href="#compatibility"
+                class="dropdown-item"
+                data-i18n="nav.dropdown.compatibility"
+              >
+                Integrations &amp; API
+              </a>
+            </div>
+          </div>
+
+          <div class="nav-dropdown">
+            <button
+              type="button"
+              class="nav-link nav-dropdown-trigger"
+              data-dropdown-toggle="products"
+              aria-expanded="false"
+              aria-controls="dropdown-products"
+            >
+              <span data-i18n="nav.products">Products</span>
+              <svg
+                class="chevron-icon"
+                width="12"
+                height="12"
+                viewBox="0 0 12 12"
+                fill="none"
+                aria-hidden="true"
+              >
+                <path
+                  d="M3 4.5L6 7.5L9 4.5"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </button>
+            <div class="dropdown-menu" id="dropdown-products" hidden>
+              <a
+                href="#benefits"
+                class="dropdown-item"
+                data-i18n="nav.dropdown.benefits"
+              >
+                Business Efficiency
+              </a>
+              <a
+                href="#news"
+                class="dropdown-item"
+                data-i18n="nav.dropdown.news"
+              >
+                News &amp; Updates
+              </a>
+              <a
+                href="#faq"
+                class="dropdown-item"
+                data-i18n="nav.dropdown.faq"
+              >
+                FAQ
+              </a>
+            </div>
+          </div>
+
+          <a href="#results" class="nav-link" data-i18n="nav.about">About</a>
+        </nav>
+
+        <a href="#home" class="brand-link" aria-label="Codera Home">
+          <svg
+            class="brand-mark"
+            width="20"
+            height="20"
+            viewBox="0 0 32 32"
+            fill="none"
+            aria-hidden="true"
+          >
+            <path d="M4 15L15 4H28L22 10H17L12 15H4Z" fill="currentColor" />
+            <path d="M4 17L15 28H28L22 22H17L12 17H4Z" fill="currentColor" />
+            <path
+              d="M16.5 16L19.5 13H26.5L23.5 16L26.5 19H19.5L16.5 16Z"
+              fill="currentColor"
+            />
+          </svg>
+          <span class="brand-wordmark">CODERA</span>
+        </a>
+
+        <div class="header-actions">
+          <div class="lang-switch" role="group" aria-label="Language switcher">
+            <button
+              type="button"
+              class="lang-btn is-active"
+              data-lang-btn="en"
+              aria-pressed="true"
+            >
+              EN
+            </button>
+            <button
+              type="button"
+              class="lang-btn"
+              data-lang-btn="vi"
+              aria-pressed="false"
+            >
+              VI
+            </button>
+          </div>
+
+          <button
+            type="button"
+            class="theme-toggle-btn"
+            data-theme-toggle
+            aria-pressed="false"
+            aria-label="Switch to dark theme"
+          >
+            <svg
+              class="theme-icon theme-icon-moon"
+              width="14"
+              height="14"
+              viewBox="0 0 24 24"
+              fill="none"
+              aria-hidden="true"
+            >
+              <path
+                d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79Z"
+                stroke="currentColor"
+                stroke-width="1.9"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+            <svg
+              class="theme-icon theme-icon-sun"
+              width="14"
+              height="14"
+              viewBox="0 0 24 24"
+              fill="none"
+              aria-hidden="true"
+            >
+              <circle
+                cx="12"
+                cy="12"
+                r="4"
+                stroke="currentColor"
+                stroke-width="1.9"
+              />
+              <path
+                d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41"
+                stroke="currentColor"
+                stroke-width="1.9"
+                stroke-linecap="round"
+              />
+            </svg>
+            <span data-theme-label>Dark</span>
+          </button>
+
+          <button
+            type="button"
+            class="btn btn-primary btn-sm header-demo-btn"
+            data-open-demo
+            data-i18n="nav.demo"
+          >
+            Get a Demo
+          </button>
+
+          <button
+            type="button"
+            class="nav-toggle"
+            id="nav-toggle"
+            aria-expanded="false"
+            aria-controls="mobile-drawer"
+            aria-label="Open navigation menu"
+            data-i18n-aria="nav.menuOpen"
+          >
+            <span class="nav-toggle-line"></span>
+            <span class="nav-toggle-line"></span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Drawer -->
+      <div class="mobile-drawer" id="mobile-drawer" hidden>
+        <nav class="mobile-drawer-nav" aria-label="Mobile navigation">
+          <div class="mobile-group-label" data-i18n="nav.solutions">
+            Solutions
+          </div>
+          <a
+            href="#capabilities"
+            class="mobile-link"
+            data-i18n="nav.dropdown.capabilities"
+          >
+            Fleet Capabilities
+          </a>
+          <a
+            href="#results"
+            class="mobile-link"
+            data-i18n="nav.dropdown.results"
+          >
+            Customer Results
+          </a>
+          <a
+            href="#compatibility"
+            class="mobile-link"
+            data-i18n="nav.dropdown.compatibility"
+          >
+            Integrations &amp; API
+          </a>
+
+          <div class="mobile-group-label" data-i18n="nav.products">
+            Products
+          </div>
+          <a
+            href="#benefits"
+            class="mobile-link"
+            data-i18n="nav.dropdown.benefits"
+          >
+            Business Efficiency
+          </a>
+          <a href="#news" class="mobile-link" data-i18n="nav.dropdown.news">
+            News &amp; Updates
+          </a>
+          <a href="#faq" class="mobile-link" data-i18n="nav.dropdown.faq">
+            FAQ
+          </a>
+          <a href="#results" class="mobile-link" data-i18n="nav.about">
+            About
+          </a>
+        </nav>
+
+        <div class="mobile-drawer-footer">
+          <div class="mobile-drawer-controls">
+            <div class="lang-switch" role="group" aria-label="Language switcher">
+              <button
+                type="button"
+                class="lang-btn is-active"
+                data-lang-btn="en"
+                aria-pressed="true"
+              >
+                EN
+              </button>
+              <button
+                type="button"
+                class="lang-btn"
+                data-lang-btn="vi"
+                aria-pressed="false"
+              >
+                VI
+              </button>
+            </div>
+
+            <button
+              type="button"
+              class="theme-toggle-btn"
+              data-theme-toggle
+              aria-pressed="false"
+              aria-label="Switch to dark theme"
+            >
+              <svg
+                class="theme-icon theme-icon-moon"
+                width="14"
+                height="14"
+                viewBox="0 0 24 24"
+                fill="none"
+                aria-hidden="true"
+              >
+                <path
+                  d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79Z"
+                  stroke="currentColor"
+                  stroke-width="1.9"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+              <svg
+                class="theme-icon theme-icon-sun"
+                width="14"
+                height="14"
+                viewBox="0 0 24 24"
+                fill="none"
+                aria-hidden="true"
+              >
+                <circle
+                  cx="12"
+                  cy="12"
+                  r="4"
+                  stroke="currentColor"
+                  stroke-width="1.9"
+                />
+                <path
+                  d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41"
+                  stroke="currentColor"
+                  stroke-width="1.9"
+                  stroke-linecap="round"
+                />
+              </svg>
+              <span data-theme-label>Dark</span>
+            </button>
+          </div>
+
+          <button
+            type="button"
+            class="btn btn-primary btn-block"
+            data-open-demo
+            data-i18n="nav.demo"
+          >
+            Get a Demo
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <!-- ===================================================================
+           2. Hero Section
+           =================================================================== -->
+      <section class="hero-section band-white" id="home">
+        <div class="container hero-copy">
+          <h1 class="hero-title">
+            <span data-i18n="hero.titleLine1">Control your fleet</span>
+            <br />
+            <span data-i18n="hero.titleLine2">like never before.</span>
+          </h1>
+          <p class="hero-subtitle" data-i18n="hero.subtitle">
+            Real-time tracking, advanced analytics, and seamless management - all
+            in one powerful platform.
+          </p>
+        </div>
+
+        <div class="hero-media">
+          <img
+            src="assets/images/hero-truck.png"
+            alt="Modern semi truck driving on an open highway at sunrise"
+            width="1440"
+            height="620"
+            fetchpriority="high"
+          />
+        </div>
+      </section>
+
+      <!-- ===================================================================
+           3. Useful for business
+           =================================================================== -->
+      <section class="section band-gray" id="benefits">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title" data-i18n="benefits.title">
+              Useful for business.
+            </h2>
+            <p class="section-subtitle" data-i18n="benefits.subtitle">
+              Our technologies enhance business efficiency and driver safety.
+            </p>
+          </div>
+
+          <div class="benefits-grid">
+            <article class="benefit-card">
+              <span class="benefit-tag" data-i18n="benefits.cards.0.tag">
+                Time saving
+              </span>
+              <div class="benefit-body">
+                <p class="benefit-stat" data-i18n="benefits.cards.0.stat">
+                  20%
+                </p>
+                <h3 class="benefit-label" data-i18n="benefits.cards.0.label">
+                  less mundanity
+                </h3>
+                <p class="benefit-desc" data-i18n="benefits.cards.0.desc">
+                  Process automation frees you to focus on other tasks.
+                </p>
+              </div>
+            </article>
+
+            <article class="benefit-card">
+              <span class="benefit-tag" data-i18n="benefits.cards.1.tag">
+                Safety
+              </span>
+              <div class="benefit-body">
+                <p class="benefit-stat" data-i18n="benefits.cards.1.stat">
+                  50%
+                </p>
+                <h3 class="benefit-label" data-i18n="benefits.cards.1.label">
+                  fewer accidents.
+                </h3>
+                <p class="benefit-desc" data-i18n="benefits.cards.1.desc">
+                  Analyzing driving behavior improves road safety.
+                </p>
+              </div>
+            </article>
+
+            <article class="benefit-card">
+              <span class="benefit-tag" data-i18n="benefits.cards.2.tag">
+                Improving efficiency
+              </span>
+              <div class="benefit-body">
+                <p class="benefit-stat" data-i18n="benefits.cards.2.stat">
+                  30%
+                </p>
+                <h3 class="benefit-label" data-i18n="benefits.cards.2.label">
+                  reduction in fuel costs.
+                </h3>
+                <p class="benefit-desc" data-i18n="benefits.cards.2.desc">
+                  Route optimization saves up to a third on fuel.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================================================================
+           4. Interactive Capabilities Paragraph
+           =================================================================== -->
+      <section class="section section-capabilities band-white" id="capabilities">
+        <div class="container">
+          <div class="capabilities-stage">
+            <p class="capabilities-copy">
+              <span data-i18n="capabilities.part1">
+                Our fleet management solutions include
+              </span>
+              <button
+                type="button"
+                class="cap-link is-active"
+                data-capability="tracking"
+                aria-pressed="true"
+                data-i18n="capabilities.items.tracking.label"
+              >
+                vehicle tracking
+              </button>
+              <span data-i18n="capabilities.part2">
+                for real-time updates and tools for
+              </span>
+              <button
+                type="button"
+                class="cap-link"
+                data-capability="maintenance"
+                aria-pressed="false"
+                data-i18n="capabilities.items.maintenance.label"
+              >
+                predictive maintenance
+              </button>
+              <span data-i18n="capabilities.part3">
+                to prevent breakdowns. Streamline operations with
+              </span>
+              <button
+                type="button"
+                class="cap-link"
+                data-capability="workflow"
+                aria-pressed="false"
+                data-i18n="capabilities.items.workflow.label"
+              >
+                workflow management
+              </button>
+              <span data-i18n="capabilities.part4">and ensure</span>
+              <button
+                type="button"
+                class="cap-link"
+                data-capability="compliance"
+                aria-pressed="false"
+                data-i18n="capabilities.items.compliance.label"
+              >
+                regulatory compliance
+              </button><span data-i18n="capabilities.part5">. Additionally, we support</span>
+              <button
+                type="button"
+                class="cap-link"
+                data-capability="sustainability"
+                aria-pressed="false"
+                data-i18n="capabilities.items.sustainability.label"
+              >
+                sustainability efforts and EV integration
+              </button><span data-i18n="capabilities.part6">, optimizing costs through efficient</span>
+              <button
+                type="button"
+                class="cap-link"
+                data-capability="admin"
+                aria-pressed="false"
+                data-i18n="capabilities.items.admin.label"
+              >
+                business administration
+              </button>.
+            </p>
+
+            <aside
+              class="capability-popover"
+              id="capability-popover"
+              aria-live="polite"
+            >
+              <div class="capability-popover-media">
+                <img
+                  id="capability-popover-img"
+                  src="assets/images/tooltip-tracking.png"
+                  alt="GPS fleet vehicle tracking preview"
+                  width="240"
+                  height="130"
+                  loading="lazy"
+                />
+              </div>
+              <div class="capability-popover-body">
+                <p id="capability-popover-desc">
+                  Track your trucks, vans, cars, trailers and assets with GPS.
+                </p>
+                <button
+                  type="button"
+                  id="capability-popover-more"
+                  class="popover-more-btn"
+                >
+                  <span data-i18n="capabilities.showMore">Show more</span>
+                  <span class="popover-arrow" aria-hidden="true">&rarr;</span>
+                </button>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================================================================
+           5. Results that speak for themselves
+           =================================================================== -->
+      <section class="section band-gray" id="results">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title results-title" data-i18n="results.title">
+              Results that speak for themselves.
+            </h2>
+            <p class="section-subtitle" data-i18n="results.subtitle">
+              Learn how we help companies around the world.
+            </p>
+          </div>
+
+          <div class="results-card">
+            <blockquote class="results-quote">
+              <span id="case-quote-before">
+                Since implementing the telematics system from
+              </span>
+              <span id="case-quote-brand" class="text-emerald">Codera</span><span id="case-quote-middle">, our fleet has reached an entirely new level of efficiency. Over six months, we have</span>
+              <span id="case-quote-highlight" class="quote-highlight">
+                reduced costs by 27%.
+              </span>
+            </blockquote>
+
+            <div class="results-author">
+              <img
+                id="case-avatar"
+                src="assets/images/avatar-james.png"
+                alt="James Anderson"
+                width="40"
+                height="40"
+                loading="lazy"
+              />
+              <div class="results-author-meta">
+                <strong id="case-author">James Anderson</strong>
+                <span id="case-role">
+                  Chief Operating Officer, Scan Global Logistics
+                </span>
+              </div>
+            </div>
+
+            <div class="results-chart-wrap">
+              <svg
+                class="results-chart"
+                viewBox="0 0 720 210"
+                role="img"
+                aria-label="Fleet operating cost reduction trend over six months"
+              >
+                <defs>
+                  <linearGradient
+                    id="emeraldAreaGrad"
+                    x1="0"
+                    y1="0"
+                    x2="0"
+                    y2="1"
+                  >
+                    <stop
+                      offset="0%"
+                      stop-color="#22C55E"
+                      stop-opacity="0.18"
+                    />
+                    <stop
+                      offset="100%"
+                      stop-color="#22C55E"
+                      stop-opacity="0"
+                    />
+                  </linearGradient>
+                </defs>
+
+                <line
+                  x1="12"
+                  y1="44"
+                  x2="708"
+                  y2="44"
+                  class="chart-baseline"
+                />
+                <text
+                  x="706"
+                  y="60"
+                  text-anchor="end"
+                  class="chart-axis-ref"
+                >
+                  100%
+                </text>
+
+                <path
+                  id="case-chart-area"
+                  d="M 12 44 L 106 44 C 235 44, 300 132, 448 149 C 542 159, 624 160, 708 160 L 708 180 L 12 180 Z"
+                  fill="url(#emeraldAreaGrad)"
+                />
+                <path
+                  id="case-chart-path"
+                  d="M 12 44 L 106 44 C 235 44, 300 132, 448 149 C 542 159, 624 160, 708 160"
+                  class="chart-curve"
+                />
+
+                <g id="case-chart-dot" transform="translate(106, 44)">
+                  <circle r="13" class="chart-dot-outer" />
+                  <circle r="7" class="chart-dot-mid" />
+                  <circle r="3.6" class="chart-dot-core" />
+                </g>
+
+                <text
+                  id="case-chart-end-label"
+                  x="706"
+                  y="149"
+                  text-anchor="end"
+                  class="chart-end-label"
+                >
+                  73%
+                </text>
+
+                <g class="chart-months">
+                  <text
+                    x="106"
+                    y="199"
+                    text-anchor="middle"
+                    data-i18n="results.months.0"
+                  >
+                    March
+                  </text>
+                  <text
+                    x="292"
+                    y="199"
+                    text-anchor="middle"
+                    data-i18n="results.months.1"
+                  >
+                    May
+                  </text>
+                  <text
+                    x="478"
+                    y="199"
+                    text-anchor="middle"
+                    data-i18n="results.months.2"
+                  >
+                    Jul
+                  </text>
+                  <text
+                    x="654"
+                    y="199"
+                    text-anchor="middle"
+                    data-i18n="results.months.3"
+                  >
+                    Sep
+                  </text>
+                </g>
+              </svg>
+            </div>
+          </div>
+
+          <div
+            class="case-switcher"
+            role="group"
+            aria-label="Customer case studies"
+          >
+            <button
+              type="button"
+              class="case-logo-btn"
+              data-case-id="xpo"
+              aria-pressed="false"
+            >
+              <span class="logo-xpo">
+                <strong>XPO</strong><span>Logistics</span>
+              </span>
+            </button>
+
+            <button
+              type="button"
+              class="case-logo-btn is-active"
+              data-case-id="scan"
+              aria-pressed="true"
+            >
+              <span class="logo-scan">
+                <span>SCAN GLOBAL</span>
+                <span>LOGISTICS</span>
+              </span>
+            </button>
+
+            <button
+              type="button"
+              class="case-logo-btn"
+              data-case-id="fedex"
+              aria-pressed="false"
+            >
+              <span class="logo-fedex">
+                <strong>Fed</strong><span>Ex</span>
+              </span>
+            </button>
+
+            <button
+              type="button"
+              class="case-logo-btn"
+              data-case-id="amazon"
+              aria-pressed="false"
+            >
+              <span class="logo-amazon">
+                <span>amazon</span>
+                <svg
+                  width="42"
+                  height="8"
+                  viewBox="0 0 42 8"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M3 2.5C12.5 7 26.5 7 37.5 2.5"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                  />
+                  <path
+                    d="M35 1.2L38.4 2.2L36.8 5.2"
+                    stroke="currentColor"
+                    stroke-width="1.4"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </span>
+            </button>
+
+            <button
+              type="button"
+              class="case-logo-btn"
+              data-case-id="exxon"
+              aria-pressed="false"
+            >
+              <span class="logo-exxon">ExxonMobil</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================================================================
+           6. Compatible with your business
+           =================================================================== -->
+      <section class="section band-white" id="compatibility">
+        <div class="container">
+          <div class="compat-grid">
+            <div class="compat-content">
+              <h2 class="section-title compat-title" data-i18n="compatibility.title">
+                Compatible with your business.
+              </h2>
+
+              <ul class="compat-list">
+                <li class="compat-item">
+                  <span class="compat-icon" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                      <rect
+                        x="3.5"
+                        y="3.5"
+                        width="7"
+                        height="7"
+                        rx="1.5"
+                        stroke="currentColor"
+                        stroke-width="1.7"
+                      />
+                      <rect
+                        x="13.5"
+                        y="3.5"
+                        width="7"
+                        height="7"
+                        rx="1.5"
+                        stroke="currentColor"
+                        stroke-width="1.7"
+                      />
+                      <rect
+                        x="3.5"
+                        y="13.5"
+                        width="7"
+                        height="7"
+                        rx="1.5"
+                        stroke="currentColor"
+                        stroke-width="1.7"
+                      />
+                      <rect
+                        x="13.5"
+                        y="13.5"
+                        width="7"
+                        height="7"
+                        rx="1.5"
+                        stroke="currentColor"
+                        stroke-width="1.7"
+                      />
+                    </svg>
+                  </span>
+                  <div>
+                    <h3 data-i18n="compatibility.items.0.title">
+                      Wide range of integrations.
+                    </h3>
+                    <p data-i18n="compatibility.items.0.desc">
+                      Our systems support integration with leading software
+                      solutions for fleet management, accounting, and analytics,
+                      including SAP, QuickBooks, Fleetio.
+                    </p>
+                  </div>
+                </li>
+
+                <li class="compat-item">
+                  <span class="compat-icon" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                      <rect
+                        x="7"
+                        y="7"
+                        width="10"
+                        height="10"
+                        rx="2"
+                        stroke="currentColor"
+                        stroke-width="1.7"
+                      />
+                      <path
+                        d="M9.5 3.5V7m5-3.5V7m-5 10v3.5m5-3.5v3.5M3.5 9.5H7m-3.5 5H7m10-5h3.5m-3.5 5h3.5"
+                        stroke="currentColor"
+                        stroke-width="1.7"
+                        stroke-linecap="round"
+                      />
+                    </svg>
+                  </span>
+                  <div>
+                    <h3 data-i18n="compatibility.items.1.title">
+                      Hardware compatibility.
+                    </h3>
+                    <p data-i18n="compatibility.items.1.desc">
+                      We work with GPS trackers, fuel sensors, driver behavior
+                      monitoring devices, and other standard telematics hardware.
+                    </p>
+                  </div>
+                </li>
+
+                <li class="compat-item">
+                  <span class="compat-icon" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                      <circle
+                        cx="12"
+                        cy="5"
+                        r="2.2"
+                        stroke="currentColor"
+                        stroke-width="1.7"
+                      />
+                      <circle
+                        cx="5.5"
+                        cy="18"
+                        r="2.2"
+                        stroke="currentColor"
+                        stroke-width="1.7"
+                      />
+                      <circle
+                        cx="18.5"
+                        cy="18"
+                        r="2.2"
+                        stroke="currentColor"
+                        stroke-width="1.7"
+                      />
+                      <path
+                        d="M11 7.1L6.7 16m6.3-8.9L17.3 16M7.7 18h8.6"
+                        stroke="currentColor"
+                        stroke-width="1.7"
+                        stroke-linecap="round"
+                      />
+                    </svg>
+                  </span>
+                  <div>
+                    <h3 data-i18n="compatibility.items.2.title">
+                      API for custom solutions.
+                    </h3>
+                    <p data-i18n="compatibility.items.2.desc">
+                      Leverage our flexible API to create a tailored solution
+                      that fits your business specific needs.
+                    </p>
+                  </div>
+                </li>
+
+                <li class="compat-item">
+                  <span class="compat-icon" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                      <circle
+                        cx="12"
+                        cy="12"
+                        r="8.5"
+                        stroke="currentColor"
+                        stroke-width="1.7"
+                      />
+                      <path
+                        d="M12 7.5V12l3.2 2"
+                        stroke="currentColor"
+                        stroke-width="1.7"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                    </svg>
+                  </span>
+                  <div>
+                    <h3 data-i18n="compatibility.items.3.title">Fast setup.</h3>
+                    <p data-i18n="compatibility.items.3.desc">
+                      Integration takes just a few hours, allowing you to
+                      immediately start optimizing your processes.
+                    </p>
+                  </div>
+                </li>
+              </ul>
+            </div>
+
+            <div class="compat-media">
+              <img
+                src="assets/images/compatible-delivery.png"
+                alt="Delivery driver carrying parcels beside a modern commercial fleet van"
+                width="540"
+                height="660"
+                loading="lazy"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================================================================
+           7. News and updates
+           =================================================================== -->
+      <section class="section band-gray" id="news">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title" data-i18n="news.title">
+              News and updates.
+            </h2>
+            <p class="section-subtitle" data-i18n="news.subtitle">
+              Stay up-to-date with the latest developments and innovations in
+              fleet management.
+            </p>
+          </div>
+
+          <div class="news-grid" id="news-grid">
+            <article class="news-card" data-news-id="0" tabindex="0">
+              <div class="news-card-media">
+                <img
+                  src="assets/images/news-sap.png"
+                  alt="Electric commercial cargo van in motion"
+                  width="360"
+                  height="220"
+                  loading="lazy"
+                />
+              </div>
+              <div class="news-card-body">
+                <h3 class="news-card-title">
+                  Integration with SAP is now complete and fully operational.
+                </h3>
+                <p class="news-card-excerpt">
+                  Users can now integrate Codera with SAP for comprehensive
+                  financial and operational fleet reporting.
+                </p>
+                <time class="news-card-date">Dec 24</time>
+              </div>
+            </article>
+
+            <article class="news-card" data-news-id="1" tabindex="0">
+              <div class="news-card-media">
+                <img
+                  src="assets/images/news-ev.png"
+                  alt="Electric fleet vehicle connected to a charging station"
+                  width="360"
+                  height="220"
+                  loading="lazy"
+                />
+              </div>
+              <div class="news-card-body">
+                <h3 class="news-card-title">
+                  Codera supports electric vehicles and fleet tools.
+                </h3>
+                <p class="news-card-excerpt">
+                  We've added tools for managing EV fleets, including battery
+                  level monitoring and smart charge routing.
+                </p>
+                <time class="news-card-date">Dec 17</time>
+              </div>
+            </article>
+
+            <article class="news-card" data-news-id="2" tabindex="0">
+              <div class="news-card-media">
+                <img
+                  src="assets/images/news-bigdata.png"
+                  alt="Freight truck traveling along a highway"
+                  width="360"
+                  height="220"
+                  loading="lazy"
+                />
+              </div>
+              <div class="news-card-body">
+                <h3 class="news-card-title">
+                  Big data technology: The future of fleet optimization.
+                </h3>
+                <p class="news-card-excerpt">
+                  Real-time data analysis unlocks new opportunities for cost
+                  reduction and predictive route planning.
+                </p>
+                <time class="news-card-date">Dec 14</time>
+              </div>
+            </article>
+          </div>
+
+          <div class="news-actions">
+            <button
+              type="button"
+              class="btn btn-primary"
+              data-open-subscribe
+              data-i18n="news.subscribe"
+            >
+              Subscribe
+            </button>
+            <button
+              type="button"
+              class="btn btn-secondary"
+              id="news-show-all"
+              data-i18n="news.showAll"
+            >
+              Show All
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================================================================
+           8. Frequently Asked Questions
+           =================================================================== -->
+      <section class="section band-white" id="faq">
+        <div class="container">
+          <div class="faq-grid">
+            <div class="faq-intro">
+              <h2 class="section-title faq-title" data-i18n="faq.title">
+                Frequently Asked Questions.
+              </h2>
+              <p class="faq-helper">
+                <span data-i18n="faq.helperBefore">
+                  Didn't find an answer to your question?
+                </span>
+                <button
+                  type="button"
+                  class="inline-link-btn"
+                  data-open-demo
+                  data-i18n="faq.contactLink"
+                >
+                  Contact us</button><span data-i18n="faq.helperAfter">, and we'll be happy to help!</span>
+              </p>
+            </div>
+
+            <div class="faq-list">
+              <div class="faq-item">
+                <h3 class="faq-heading">
+                  <button
+                    type="button"
+                    class="faq-trigger"
+                    aria-expanded="true"
+                    aria-controls="faq-panel-0"
+                    id="faq-trigger-0"
+                  >
+                    <span class="faq-icon" aria-hidden="true"></span>
+                    <span class="faq-question" data-i18n="faq.items.0.q">
+                      How quickly can I start using your solutions?
+                    </span>
+                  </button>
+                </h3>
+                <div
+                  class="faq-panel"
+                  id="faq-panel-0"
+                  role="region"
+                  aria-labelledby="faq-trigger-0"
+                >
+                  <p data-i18n="faq.items.0.a">
+                    Our solutions are easy to implement and can be up and running
+                    in just a few days, depending on your fleet size and system
+                    integration needs.
+                  </p>
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <h3 class="faq-heading">
+                  <button
+                    type="button"
+                    class="faq-trigger"
+                    aria-expanded="false"
+                    aria-controls="faq-panel-1"
+                    id="faq-trigger-1"
+                  >
+                    <span class="faq-icon" aria-hidden="true"></span>
+                    <span class="faq-question" data-i18n="faq.items.1.q">
+                      Which types of vehicles are compatible with your system?
+                    </span>
+                  </button>
+                </h3>
+                <div
+                  class="faq-panel"
+                  id="faq-panel-1"
+                  role="region"
+                  aria-labelledby="faq-trigger-1"
+                  hidden
+                >
+                  <p data-i18n="faq.items.1.a">
+                    Codera works across heavy-duty trucks, commercial vans,
+                    passenger fleets, trailers, electric vehicles, and heavy
+                    machinery.
+                  </p>
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <h3 class="faq-heading">
+                  <button
+                    type="button"
+                    class="faq-trigger"
+                    aria-expanded="false"
+                    aria-controls="faq-panel-2"
+                    id="faq-trigger-2"
+                  >
+                    <span class="faq-icon" aria-hidden="true"></span>
+                    <span class="faq-question" data-i18n="faq.items.2.q">
+                      Can I integrate your systems with existing hardware?
+                    </span>
+                  </button>
+                </h3>
+                <div
+                  class="faq-panel"
+                  id="faq-panel-2"
+                  role="region"
+                  aria-labelledby="faq-trigger-2"
+                  hidden
+                >
+                  <p data-i18n="faq.items.2.a">
+                    Yes. We support hundreds of industry-standard GPS trackers,
+                    OBD-II devices, CAN bus sensors, and camera systems without
+                    costly rip-and-replace upgrades.
+                  </p>
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <h3 class="faq-heading">
+                  <button
+                    type="button"
+                    class="faq-trigger"
+                    aria-expanded="false"
+                    aria-controls="faq-panel-3"
+                    id="faq-trigger-3"
+                  >
+                    <span class="faq-icon" aria-hidden="true"></span>
+                    <span class="faq-question" data-i18n="faq.items.3.q">
+                      How can I access fleet data?
+                    </span>
+                  </button>
+                </h3>
+                <div
+                  class="faq-panel"
+                  id="faq-panel-3"
+                  role="region"
+                  aria-labelledby="faq-trigger-3"
+                  hidden
+                >
+                  <p data-i18n="faq.items.3.a">
+                    Access real-time maps, reports, and alerts from any desktop
+                    browser, our iOS and Android mobile apps, or via our REST
+                    API and webhooks.
+                  </p>
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <h3 class="faq-heading">
+                  <button
+                    type="button"
+                    class="faq-trigger"
+                    aria-expanded="false"
+                    aria-controls="faq-panel-4"
+                    id="faq-trigger-4"
+                  >
+                    <span class="faq-icon" aria-hidden="true"></span>
+                    <span class="faq-question" data-i18n="faq.items.4.q">
+                      Do you provide technical support?
+                    </span>
+                  </button>
+                </h3>
+                <div
+                  class="faq-panel"
+                  id="faq-panel-4"
+                  role="region"
+                  aria-labelledby="faq-trigger-4"
+                  hidden
+                >
+                  <p data-i18n="faq.items.4.a">
+                    Every subscription includes 24/7 technical support, dedicated
+                    onboarding specialists, and proactive hardware diagnostics.
+                  </p>
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <h3 class="faq-heading">
+                  <button
+                    type="button"
+                    class="faq-trigger"
+                    aria-expanded="false"
+                    aria-controls="faq-panel-5"
+                    id="faq-trigger-5"
+                  >
+                    <span class="faq-icon" aria-hidden="true"></span>
+                    <span class="faq-question" data-i18n="faq.items.5.q">
+                      How do your solutions help reduce costs?
+                    </span>
+                  </button>
+                </h3>
+                <div
+                  class="faq-panel"
+                  id="faq-panel-5"
+                  role="region"
+                  aria-labelledby="faq-trigger-5"
+                  hidden
+                >
+                  <p data-i18n="faq.items.5.a">
+                    Route optimization, idle-time alerts, driver coaching, and
+                    predictive maintenance work together to lower fuel spend and
+                    prevent expensive roadside repairs.
+                  </p>
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <h3 class="faq-heading">
+                  <button
+                    type="button"
+                    class="faq-trigger"
+                    aria-expanded="false"
+                    aria-controls="faq-panel-6"
+                    id="faq-trigger-6"
+                  >
+                    <span class="faq-icon" aria-hidden="true"></span>
+                    <span class="faq-question" data-i18n="faq.items.6.q">
+                      Are my data secure?
+                    </span>
+                  </button>
+                </h3>
+                <div
+                  class="faq-panel"
+                  id="faq-panel-6"
+                  role="region"
+                  aria-labelledby="faq-trigger-6"
+                  hidden
+                >
+                  <p data-i18n="faq.items.6.a">
+                    All fleet telemetry and company data are encrypted in transit
+                    and at rest with TLS 1.3 and AES-256 inside SOC 2 Type II
+                    certified infrastructure.
+                  </p>
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <h3 class="faq-heading">
+                  <button
+                    type="button"
+                    class="faq-trigger"
+                    aria-expanded="false"
+                    aria-controls="faq-panel-7"
+                    id="faq-trigger-7"
+                  >
+                    <span class="faq-icon" aria-hidden="true"></span>
+                    <span class="faq-question" data-i18n="faq.items.7.q">
+                      Do you offer a free trial?
+                    </span>
+                  </button>
+                </h3>
+                <div
+                  class="faq-panel"
+                  id="faq-panel-7"
+                  role="region"
+                  aria-labelledby="faq-trigger-7"
+                  hidden
+                >
+                  <p data-i18n="faq.items.7.a">
+                    Yes, we provide a guided 14-day pilot program so your team
+                    can test live tracking, analytics, and ERP integrations with
+                    zero obligation.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================================================================
+           9. Dark CTA Banner
+           =================================================================== -->
+      <section class="section section-cta band-white" id="contact">
+        <div class="container">
+          <div class="cta-banner">
+            <h2 class="cta-title" data-i18n="cta.title">
+              Increase efficiency, reduce costs, and enhance safety with
+              Codera's solutions.
+            </h2>
+            <div class="cta-actions">
+              <button
+                type="button"
+                class="btn btn-light"
+                data-open-demo
+                data-i18n="cta.demo"
+              >
+                Get a Demo
+              </button>
+              <button
+                type="button"
+                class="btn btn-dark-ghost"
+                id="copy-email-btn"
+                data-email="info@codera-fleet.com"
+              >
+                info@codera-fleet.com
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ===================================================================
+         Footer
+         =================================================================== -->
+    <footer class="site-footer band-white">
+      <div class="container">
+        <div class="footer-main">
+          <div class="footer-brand-col">
+            <a href="#home" class="footer-brand" aria-label="Codera Home">
+              <svg
+                width="18"
+                height="18"
+                viewBox="0 0 32 32"
+                fill="none"
+                aria-hidden="true"
+              >
+                <path d="M4 15L15 4H28L22 10H17L12 15H4Z" fill="currentColor" />
+                <path
+                  d="M4 17L15 28H28L22 22H17L12 17H4Z"
+                  fill="currentColor"
+                />
+                <path
+                  d="M16.5 16L19.5 13H26.5L23.5 16L26.5 19H19.5L16.5 16Z"
+                  fill="currentColor"
+                />
+              </svg>
+              <span>CODERA</span>
+            </a>
+
+            <div class="footer-socials">
+              <a
+                href="https://x.com"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                x.com
+              </a>
+              <a
+                href="https://facebook.com"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                facebook.com
+              </a>
+            </div>
+          </div>
+
+          <div class="footer-columns">
+            <ul class="footer-col">
+              <li>
+                <a href="#capabilities" data-i18n="footer.col1.0">Solutions</a>
+              </li>
+              <li>
+                <a href="#compatibility" data-i18n="footer.col1.1">Services</a>
+              </li>
+              <li>
+                <a href="#benefits" data-i18n="footer.col1.2">Products</a>
+              </li>
+              <li>
+                <a href="#results" data-i18n="footer.col1.3">Case Studies</a>
+              </li>
+              <li>
+                <button
+                  type="button"
+                  class="footer-link-btn"
+                  data-open-demo
+                  data-i18n="footer.col1.4"
+                >
+                  Pricing
+                </button>
+              </li>
+            </ul>
+
+            <ul class="footer-col">
+              <li>
+                <a href="#results" data-i18n="footer.col2.0">About Us</a>
+              </li>
+              <li>
+                <a href="#news" data-i18n="footer.col2.1">Blog</a>
+              </li>
+              <li>
+                <a href="#news" data-i18n="footer.col2.2">News</a>
+              </li>
+              <li>
+                <a href="#faq" data-i18n="footer.col2.3">FAQ</a>
+              </li>
+              <li>
+                <button
+                  type="button"
+                  class="footer-link-btn"
+                  data-open-demo
+                  data-i18n="footer.col2.4"
+                >
+                  Support
+                </button>
+              </li>
+            </ul>
+
+            <ul class="footer-col">
+              <li>
+                <button
+                  type="button"
+                  class="footer-link-btn"
+                  data-open-demo
+                  data-i18n="footer.col3.0"
+                >
+                  Contact Us
+                </button>
+              </li>
+              <li>
+                <a href="#contact" data-i18n="footer.col3.1">Locations</a>
+              </li>
+            </ul>
+
+            <ul class="footer-col">
+              <li>
+                <a href="#contact" data-i18n="footer.col4.0">
+                  Terms of Service
+                </a>
+              </li>
+              <li>
+                <a href="#contact" data-i18n="footer.col4.1">Privacy Policy</a>
+              </li>
+              <li>
+                <a href="#contact" data-i18n="footer.col4.2">Cookies Policy</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="container">
+          <p class="footer-copyright" data-i18n="footer.copyright">
+            &copy; 2024 Codera Inc. All rights reserved.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ===================================================================
+         10. Modals (Demo Request, Newsletter Subscribe, News Preview)
+         =================================================================== -->
+    <div
+      class="modal-backdrop"
+      id="demo-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="demo-modal-title"
+      hidden
+    >
+      <div class="modal-dialog modal-dialog-md">
+        <div class="modal-header">
+          <div>
+            <h2 class="modal-title" id="demo-modal-title" data-i18n="modals.demo.title">
+              Request a personalized demo
+            </h2>
+            <p class="modal-subtitle" data-i18n="modals.demo.subtitle">
+              See how Codera can lower fuel costs and automate fleet operations.
+            </p>
+          </div>
+          <button
+            type="button"
+            class="modal-close"
+            id="demo-close-btn"
+            aria-label="Close modal"
+            data-i18n-aria="modals.close"
+          >
+            &times;
+          </button>
+        </div>
+
+        <form class="modal-form" id="demo-form" novalidate>
+          <div class="form-row">
+            <div class="form-field">
+              <label for="demo-name" data-i18n="modals.demo.nameLabel">
+                Full name
+              </label>
+              <input
+                type="text"
+                id="demo-name"
+                name="name"
+                autocomplete="name"
+                required
+                placeholder="Alex Morgan"
+                data-i18n-placeholder="modals.demo.namePlaceholder"
+              />
+              <span class="field-error" id="error-demo-name" role="alert"></span>
+            </div>
+
+            <div class="form-field">
+              <label for="demo-email" data-i18n="modals.demo.emailLabel">
+                Work email
+              </label>
+              <input
+                type="email"
+                id="demo-email"
+                name="email"
+                autocomplete="email"
+                required
+                placeholder="alex@company.com"
+                data-i18n-placeholder="modals.demo.emailPlaceholder"
+              />
+              <span class="field-error" id="error-demo-email" role="alert"></span>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-field">
+              <label for="demo-company" data-i18n="modals.demo.companyLabel">
+                Company
+              </label>
+              <input
+                type="text"
+                id="demo-company"
+                name="company"
+                autocomplete="organization"
+                required
+                placeholder="Northstar Logistics"
+                data-i18n-placeholder="modals.demo.companyPlaceholder"
+              />
+              <span
+                class="field-error"
+                id="error-demo-company"
+                role="alert"
+              ></span>
+            </div>
+
+            <div class="form-field">
+              <label for="demo-fleet-size" data-i18n="modals.demo.fleetLabel">
+                Fleet size
+              </label>
+              <select id="demo-fleet-size" name="fleetSize">
+                <option value="1-25" data-i18n="modals.demo.fleetOptions.0">
+                  1–25 vehicles
+                </option>
+                <option value="26-100" data-i18n="modals.demo.fleetOptions.1">
+                  26–100 vehicles
+                </option>
+                <option value="101-500" data-i18n="modals.demo.fleetOptions.2">
+                  101–500 vehicles
+                </option>
+                <option value="500+" data-i18n="modals.demo.fleetOptions.3">
+                  500+ vehicles
+                </option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label for="demo-topic" data-i18n="modals.demo.topicLabel">
+              Primary focus
+            </label>
+            <select id="demo-topic" name="topic">
+              <option value="tracking" data-i18n="capabilities.items.tracking.label">
+                vehicle tracking
+              </option>
+              <option
+                value="maintenance"
+                data-i18n="capabilities.items.maintenance.label"
+              >
+                predictive maintenance
+              </option>
+              <option value="workflow" data-i18n="capabilities.items.workflow.label">
+                workflow management
+              </option>
+              <option
+                value="compliance"
+                data-i18n="capabilities.items.compliance.label"
+              >
+                regulatory compliance
+              </option>
+              <option
+                value="sustainability"
+                data-i18n="capabilities.items.sustainability.label"
+              >
+                sustainability efforts and EV integration
+              </option>
+              <option value="admin" data-i18n="capabilities.items.admin.label">
+                business administration
+              </option>
+            </select>
+          </div>
+
+          <div class="form-field">
+            <label for="demo-notes" data-i18n="modals.demo.notesLabel">
+              Notes (optional)
+            </label>
+            <textarea
+              id="demo-notes"
+              name="notes"
+              rows="3"
+              placeholder="Tell us about your current fleet setup or ERP tools..."
+              data-i18n-placeholder="modals.demo.notesPlaceholder"
+            ></textarea>
+          </div>
+
+          <div
+            class="form-status"
+            id="demo-status"
+            role="status"
+            aria-live="polite"
+          ></div>
+
+          <button
+            type="submit"
+            class="btn btn-primary btn-block"
+            data-i18n="modals.demo.submit"
+          >
+            Request Demo
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <div
+      class="modal-backdrop"
+      id="subscribe-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="subscribe-modal-title"
+      hidden
+    >
+      <div class="modal-dialog modal-dialog-sm">
+        <div class="modal-header">
+          <div>
+            <h2
+              class="modal-title"
+              id="subscribe-modal-title"
+              data-i18n="modals.subscribe.title"
+            >
+              Subscribe to fleet updates
+            </h2>
+            <p class="modal-subtitle" data-i18n="modals.subscribe.subtitle">
+              Product releases, EV guides, and telematics benchmarks delivered
+              monthly.
+            </p>
+          </div>
+          <button
+            type="button"
+            class="modal-close"
+            id="subscribe-close-btn"
+            aria-label="Close modal"
+            data-i18n-aria="modals.close"
+          >
+            &times;
+          </button>
+        </div>
+
+        <form class="modal-form" id="subscribe-form" novalidate>
+          <div class="form-field">
+            <label for="subscribe-email" data-i18n="modals.subscribe.emailLabel">
+              Work email
+            </label>
+            <input
+              type="email"
+              id="subscribe-email"
+              name="email"
+              autocomplete="email"
+              required
+              placeholder="you@company.com"
+              data-i18n-placeholder="modals.subscribe.emailPlaceholder"
+            />
+            <span
+              class="field-error"
+              id="error-subscribe-email"
+              role="alert"
+            ></span>
+          </div>
+
+          <div
+            class="form-status"
+            id="subscribe-status"
+            role="status"
+            aria-live="polite"
+          ></div>
+
+          <button
+            type="submit"
+            class="btn btn-primary btn-block"
+            data-i18n="modals.subscribe.submit"
+          >
+            Subscribe
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <div
+      class="modal-backdrop"
+      id="news-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="news-modal-title"
+      hidden
+    >
+      <div class="modal-dialog modal-dialog-md modal-news">
+        <button
+          type="button"
+          class="modal-close modal-close-float"
+          id="news-close-btn"
+          aria-label="Close modal"
+          data-i18n-aria="modals.close"
+        >
+          &times;
+        </button>
+        <div class="news-modal-media">
+          <img
+            id="news-modal-img"
+            src="assets/images/news-sap.png"
+            alt=""
+            width="560"
+            height="260"
+          />
+        </div>
+        <div class="news-modal-content">
+          <time class="news-modal-date" id="news-modal-date"></time>
+          <h2 class="modal-title" id="news-modal-title"></h2>
+          <div class="news-modal-body" id="news-modal-body"></div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
