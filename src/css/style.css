@@ -649,8 +649,7 @@ blockquote {
 .hero-media {
   position: relative;
   width: 100%;
-  max-width: 1440px;
-  margin: 40px auto 0;
+  margin: 40px 0 0;
   overflow: hidden;
 }
 
@@ -668,7 +667,7 @@ blockquote {
   width: 100%;
   aspect-ratio: 16 / 7.1;
   min-height: 280px;
-  max-height: 580px;
+  max-height: 680px;
   object-fit: cover;
   object-position: center 48%;
 }
@@ -985,21 +984,21 @@ blockquote {
   align-items: center;
   justify-content: center;
   gap: 10px;
-  margin-top: 24px;
+  margin-top: 26px;
 }
 
 .case-logo-btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-width: 118px;
-  height: 44px;
-  padding: 0 16px;
-  border-radius: 8px;
-  border: 1.5px solid transparent;
+  min-width: 112px;
+  height: 54px;
+  padding: 0 22px;
+  border-radius: 10px;
+  border: 1.5px solid var(--border-medium);
   background-color: transparent;
   color: var(--text-muted);
-  opacity: 0.72;
+  opacity: 0.85;
   transition:
     opacity var(--transition),
     color var(--transition),
@@ -1010,65 +1009,22 @@ blockquote {
 .case-logo-btn:hover {
   opacity: 1;
   color: var(--text-primary);
+  border-color: var(--text-muted);
   background-color: var(--bg-surface);
 }
 
 .case-logo-btn.is-active {
   opacity: 1;
   color: var(--text-primary);
-  background-color: var(--bg-surface);
+  background-color: transparent;
   border-color: var(--text-primary);
-  box-shadow: var(--shadow-soft);
 }
 
-.logo-xpo {
-  font-size: 13px;
-  letter-spacing: -0.02em;
-}
-
-.logo-xpo strong {
-  font-weight: 800;
-  margin-right: 1px;
-}
-
-.logo-scan {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  font-size: 8.5px;
-  font-weight: 800;
-  line-height: 1.15;
-  letter-spacing: 0.08em;
-}
-
-.logo-fedex {
-  font-size: 15px;
-  letter-spacing: -0.04em;
-  font-weight: 700;
-}
-
-.logo-fedex strong {
-  font-weight: 800;
-}
-
-.logo-amazon {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  font-size: 14px;
-  font-weight: 700;
-  line-height: 1;
-  letter-spacing: -0.03em;
-}
-
-.logo-amazon svg {
-  margin-top: 1px;
-}
-
-.logo-exxon {
-  font-size: 13.5px;
-  font-weight: 700;
-  letter-spacing: -0.02em;
+.case-brand-svg {
+  display: block;
+  height: auto;
+  overflow: visible;
+  pointer-events: none;
 }
 
 /* ==========================================================================
