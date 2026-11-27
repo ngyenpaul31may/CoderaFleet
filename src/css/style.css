@@ -620,18 +620,25 @@ blockquote {
    ========================================================================== */
 
 .hero-section {
-  padding-top: 64px;
+  display: flex;
+  flex-direction: column;
+  height: calc(100vh - var(--header-height));
+  height: calc(100svh - var(--header-height));
+  min-height: 540px;
+  max-height: 920px;
+  padding-top: clamp(28px, 4.5vh, 52px);
   padding-bottom: 0;
   overflow: hidden;
 }
 
 .hero-copy {
+  flex: 0 0 auto;
   text-align: center;
   max-width: 760px;
 }
 
 .hero-title {
-  font-size: clamp(2.55rem, 5.4vw, 4.15rem);
+  font-size: clamp(2.3rem, 4.8vw, 3.85rem);
   font-weight: 700;
   line-height: 1.06;
   letter-spacing: -0.04em;
@@ -640,7 +647,7 @@ blockquote {
 
 .hero-subtitle {
   max-width: 470px;
-  margin: 20px auto 0;
+  margin: 14px auto 0;
   font-size: 15px;
   line-height: 1.55;
   color: var(--text-secondary);
@@ -648,8 +655,10 @@ blockquote {
 
 .hero-media {
   position: relative;
+  flex: 1 1 0;
+  min-height: 0;
   width: 100%;
-  margin: 40px 0 0;
+  margin: clamp(20px, 3vh, 36px) 0 0;
   overflow: hidden;
 }
 
@@ -665,11 +674,9 @@ blockquote {
 
 .hero-media img {
   width: 100%;
-  aspect-ratio: 16 / 7.1;
-  min-height: 280px;
-  max-height: 680px;
+  height: 100%;
   object-fit: cover;
-  object-position: center 48%;
+  object-position: center 68%;
 }
 
 /* ==========================================================================
@@ -745,17 +752,18 @@ blockquote {
    ========================================================================== */
 
 .section-capabilities {
-  padding: 112px 0;
+  padding: 136px 0;
 }
 
 .capabilities-stage {
   position: relative;
   max-width: 740px;
   margin: 0 auto;
-  padding-bottom: 180px;
+  padding-bottom: 0;
 }
 
 .capabilities-copy {
+  text-align: center;
   font-size: clamp(1.38rem, 2.35vw, 1.72rem);
   font-weight: 500;
   line-height: 1.56;
@@ -806,10 +814,23 @@ blockquote {
   border: 1px solid var(--border-medium);
   box-shadow: var(--shadow-float);
   overflow: hidden;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transform: translateY(6px);
   transition:
-    left 0.28s var(--ease),
-    top 0.28s var(--ease),
-    opacity 0.2s ease;
+    left 0.24s var(--ease),
+    top 0.24s var(--ease),
+    opacity 0.2s ease,
+    transform 0.2s var(--ease),
+    visibility 0.2s ease;
+}
+
+.capability-popover.is-visible {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transform: translateY(0);
 }
 
 .capability-popover-media {
@@ -1744,12 +1765,17 @@ blockquote {
   }
 
   .capability-popover {
+    display: none;
     position: static;
     left: auto !important;
     top: auto !important;
     width: 100%;
     max-width: 340px;
     margin: 24px auto 0;
+  }
+
+  .capability-popover.is-visible {
+    display: block;
   }
 
   .results-card {
@@ -1772,16 +1798,16 @@ blockquote {
   }
 
   .hero-section {
-    padding-top: 44px;
+    min-height: 500px;
+    padding-top: 28px;
   }
 
   .hero-media {
-    margin-top: 28px;
+    margin-top: 20px;
   }
 
   .hero-media img {
-    aspect-ratio: 4 / 3;
-    min-height: 220px;
+    object-position: center 65%;
   }
 
   .section {

@@ -83,7 +83,7 @@
   const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
   const state = {
-    activeCapability: "tracking",
+    activeCapability: null,
     activeCaseId: "scan",
     showAllNews: false,
     activeNewsIndex: null,
@@ -232,18 +232,29 @@
   }
 
   function renderCapabilityPopover() {
-    const capId = CAPABILITIES[state.activeCapability]
-      ? state.activeCapability
-      : "tracking";
-    const cap = CAPABILITIES[capId];
-    const imgEl = document.getElementById("capability-popover-img");
-    const descEl = document.getElementById("capability-popover-desc");
+    const popover = document.getElementById("capability-popover");
+    const capId =
+      state.activeCapability && CAPABILITIES[state.activeCapability]
+        ? state.activeCapability
+        : null;
 
     document.querySelectorAll("[data-capability]").forEach((btn) => {
-      const isActive = btn.getAttribute("data-capability") === capId;
+      const isActive = Boolean(capId) && btn.getAttribute("data-capability") === capId;
       btn.classList.toggle("is-active", isActive);
       btn.setAttribute("aria-pressed", String(isActive));
     });
+
+    if (!capId) {
+      if (popover) {
+        popover.classList.remove("is-visible");
+        popover.setAttribute("aria-hidden", "true");
+      }
+      return;
+    }
+
+    const cap = CAPABILITIES[capId];
+    const imgEl = document.getElementById("capability-popover-img");
+    const descEl = document.getElementById("capability-popover-desc");
 
     const label = tr(`capabilities.items.${capId}.label`, capId);
     const desc = tr(
@@ -259,36 +270,104 @@
       descEl.textContent = desc;
     }
 
+    if (popover) {
+      popover.classList.add("is-visible");
+      popover.setAttribute("aria-hidden", "false");
+    }
+
     positionCapabilityPopover();
   }
 
   function bindCapabilities() {
     const triggers = document.querySelectorAll("[data-capability]");
-    triggers.forEach((btn) => {
-      const activate = () => {
-        const capId = btn.getAttribute("data-capability");
-        if (!capId || !CAPABILITIES[capId]) return;
-        state.activeCapability = capId;
+    const popover = document.getElementById("capability-popover");
+    const stage = popover?.closest(".capabilities-stage");
+    let hideTimer = null;
+
+    const cancelHide = () => {
+      if (hideTimer) {
+        clearTimeout(hideTimer);
+        hideTimer = null;
+      }
+    };
+
+    const closeCapability = () => {
+      cancelHide();
+      if (state.activeCapability !== null) {
+        state.activeCapability = null;
         renderCapabilityPopover();
-      };
-      btn.addEventListener("click", activate);
-      btn.addEventListener("mouseenter", activate);
-      btn.addEventListener("focus", activate);
+      }
+    };
+
+    const scheduleHide = () => {
+      cancelHide();
+      hideTimer = setTimeout(closeCapability, 140);
+    };
+
+    const showCapability = (capId) => {
+      if (!capId || !CAPABILITIES[capId]) return;
+      cancelHide();
+      state.activeCapability = capId;
+      renderCapabilityPopover();
+    };
+
+    triggers.forEach((btn) => {
+      const capId = btn.getAttribute("data-capability");
+      btn.addEventListener("mouseenter", () => showCapability(capId));
+      btn.addEventListener("mouseleave", scheduleHide);
+      btn.addEventListener("focus", () => showCapability(capId));
+      btn.addEventListener("blur", (e) => {
+        if (stage && e.relatedTarget && stage.contains(e.relatedTarget)) return;
+        scheduleHide();
+      });
+      btn.addEventListener("click", () => {
+        if (
+          window.matchMedia("(hover: none)").matches &&
+          state.activeCapability === capId
+        ) {
+          closeCapability();
+        } else {
+          showCapability(capId);
+        }
+      });
+    });
+
+    popover?.addEventListener("mouseenter", cancelHide);
+    popover?.addEventListener("mouseleave", scheduleHide);
+    popover?.addEventListener("focusout", (e) => {
+      if (stage && e.relatedTarget && stage.contains(e.relatedTarget)) return;
+      scheduleHide();
+    });
+
+    document.addEventListener("click", (e) => {
+      if (stage && !stage.contains(e.target)) {
+        closeCapability();
+      }
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && state.activeCapability !== null) {
+        closeCapability();
+      }
     });
 
     document
       .getElementById("capability-popover-more")
       ?.addEventListener("click", (e) => {
-        openDemoModal(state.activeCapability, e.currentTarget);
+        const chosen = state.activeCapability || "tracking";
+        closeCapability();
+        openDemoModal(chosen, e.currentTarget);
       });
 
     let resizeRaf = null;
     window.addEventListener("resize", () => {
+      if (!state.activeCapability) return;
       if (resizeRaf) cancelAnimationFrame(resizeRaf);
       resizeRaf = requestAnimationFrame(positionCapabilityPopover);
     });
-    // Re-align popover once webfont metrics settle
-    document.fonts?.ready?.then(positionCapabilityPopover);
+    document.fonts?.ready?.then(() => {
+      if (state.activeCapability) positionCapabilityPopover();
+    });
   }
 
   /* -----------------------------------------------------------------------
