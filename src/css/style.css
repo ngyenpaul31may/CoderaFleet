@@ -880,9 +880,9 @@ blockquote {
 }
 
 .results-card {
-  max-width: 780px;
+  max-width: 1040px;
   margin: 44px auto 0;
-  padding: 40px 44px 28px;
+  padding: 44px 56px 32px;
   border-radius: var(--radius-lg);
   background-color: var(--bg-surface);
   border: 1px solid var(--border-subtle);
