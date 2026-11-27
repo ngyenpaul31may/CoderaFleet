@@ -225,7 +225,7 @@
       btnRect.left - stageRect.left + btnRect.width / 2 - popoverWidth / 2;
     const maxLeft = Math.max(0, stage.clientWidth - popoverWidth);
     const clampedLeft = Math.min(Math.max(0, rawLeft), maxLeft);
-    const top = btnRect.bottom - stageRect.top + 14;
+    const top = btnRect.bottom - stageRect.top + 10;
 
     popover.style.left = `${Math.round(clampedLeft)}px`;
     popover.style.top = `${Math.round(top)}px`;
@@ -301,7 +301,7 @@
 
     const scheduleHide = () => {
       cancelHide();
-      hideTimer = setTimeout(closeCapability, 140);
+      hideTimer = setTimeout(closeCapability, 180);
     };
 
     const showCapability = (capId) => {

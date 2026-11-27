@@ -23,7 +23,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap"
       rel="stylesheet"
     />
 
@@ -39,10 +39,10 @@
         } catch {}
       })();
     </script>
-    <link rel="stylesheet" href="css/style.css" />
-    <script src="js/i18n.js" defer></script>
-    <script src="js/theme.js" defer></script>
-    <script src="js/main.js" defer></script>
+    <link rel="stylesheet" href="css/style.css?v=7" />
+    <script src="js/i18n.js?v=2" defer></script>
+    <script src="js/theme.js?v=2" defer></script>
+    <script src="js/main.js?v=2" defer></script>
   </head>
   <body>
     <a href="#main-content" class="skip-link" data-i18n="nav.skip">
@@ -163,18 +163,22 @@
         <a href="#home" class="brand-link" aria-label="Codera Home">
           <svg
             class="brand-mark"
-            width="20"
-            height="20"
-            viewBox="0 0 32 32"
+            width="22"
+            height="22"
+            viewBox="0 0 28 28"
             fill="none"
             aria-hidden="true"
           >
-            <path d="M4 15L15 4H28L22 10H17L12 15H4Z" fill="currentColor" />
-            <path d="M4 17L15 28H28L22 22H17L12 17H4Z" fill="currentColor" />
-            <path
-              d="M16.5 16L19.5 13H26.5L23.5 16L26.5 19H19.5L16.5 16Z"
-              fill="currentColor"
-            />
+            <defs>
+              <clipPath id="headerCoderaClip">
+                <rect width="28" height="28" rx="6" />
+              </clipPath>
+            </defs>
+            <g clip-path="url(#headerCoderaClip)" fill="currentColor">
+              <path d="M0 0H23L0 23Z" />
+              <path d="M28 0.5V9L9 28H0.5Z" />
+              <path d="M28 14.5V28H14.5Z" />
+            </g>
           </svg>
           <span class="brand-wordmark">CODERA</span>
         </a>
@@ -781,7 +785,7 @@
                   x="69"
                   y="18"
                   text-anchor="middle"
-                  font-family="Inter, Arial, sans-serif"
+                  font-family="Plus Jakarta Sans, Arial, sans-serif"
                   font-size="16.5"
                   font-weight="800"
                   letter-spacing="-0.4"
@@ -811,7 +815,7 @@
                     x="115"
                     y="14.5"
                     text-anchor="end"
-                    font-family="Inter, Arial, sans-serif"
+                    font-family="Plus Jakarta Sans, Arial, sans-serif"
                     font-size="13.2"
                     font-weight="800"
                     letter-spacing="0.35"
@@ -822,7 +826,7 @@
                     x="115"
                     y="29.5"
                     text-anchor="end"
-                    font-family="Inter, Arial, sans-serif"
+                    font-family="Plus Jakarta Sans, Arial, sans-serif"
                     font-size="13.2"
                     font-weight="800"
                     letter-spacing="0.35"
@@ -852,7 +856,7 @@
                   x="44"
                   y="21"
                   text-anchor="middle"
-                  font-family="Inter, Arial, sans-serif"
+                  font-family="Plus Jakarta Sans, Arial, sans-serif"
                   font-size="24"
                   font-weight="800"
                   letter-spacing="-1.4"
@@ -882,7 +886,7 @@
                   y="18.5"
                   text-anchor="middle"
                   fill="currentColor"
-                  font-family="Inter, Arial, sans-serif"
+                  font-family="Plus Jakarta Sans, Arial, sans-serif"
                   font-size="20.5"
                   font-weight="700"
                   letter-spacing="-0.6"
@@ -925,7 +929,7 @@
                 <text
                   x="4"
                   y="18.5"
-                  font-family="Inter, Arial, sans-serif"
+                  font-family="Plus Jakarta Sans, Arial, sans-serif"
                   font-size="18.5"
                   font-weight="800"
                   letter-spacing="-0.4"
@@ -942,7 +946,7 @@
                 <text
                   x="40.5"
                   y="18.5"
-                  font-family="Inter, Arial, sans-serif"
+                  font-family="Plus Jakarta Sans, Arial, sans-serif"
                   font-size="18.5"
                   font-weight="800"
                   letter-spacing="-0.4"
@@ -1550,21 +1554,22 @@
           <div class="footer-brand-col">
             <a href="#home" class="footer-brand" aria-label="Codera Home">
               <svg
-                width="18"
-                height="18"
-                viewBox="0 0 32 32"
+                width="26"
+                height="26"
+                viewBox="0 0 28 28"
                 fill="none"
                 aria-hidden="true"
               >
-                <path d="M4 15L15 4H28L22 10H17L12 15H4Z" fill="currentColor" />
-                <path
-                  d="M4 17L15 28H28L22 22H17L12 17H4Z"
-                  fill="currentColor"
-                />
-                <path
-                  d="M16.5 16L19.5 13H26.5L23.5 16L26.5 19H19.5L16.5 16Z"
-                  fill="currentColor"
-                />
+                <defs>
+                  <clipPath id="footerCoderaClip">
+                    <rect width="28" height="28" rx="6" />
+                  </clipPath>
+                </defs>
+                <g clip-path="url(#footerCoderaClip)" fill="currentColor">
+                  <path d="M0 0H23L0 23Z" />
+                  <path d="M28 0.5V9L9 28H0.5Z" />
+                  <path d="M28 14.5V28H14.5Z" />
+                </g>
               </svg>
               <span>CODERA</span>
             </a>

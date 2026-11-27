@@ -62,7 +62,7 @@
 | **Màu thương hiệu chính (Brand Ink)** | `#111315` (Light) · `#F4F6FA` (Dark) |
 | **Màu nhấn & Biểu đồ (Emerald Accent)** | `#16A36E` / `#22C55E` (Light) · `#22C55E` / `#34D399` (Dark) |
 | **Nền giao diện (Canvas & Surface)** | Light `#FFFFFF` / `#F4F4F6` · Dark `#0B0D10` / `#12151B` / `#171B22` |
-| **Typography** | `Inter` (`400–800`) |
+| **Typography** | `Plus Jakarta Sans` (`400–800`, Italic) |
 | **Bộ logo SVG & Favicon đồng bộ** | `logo-mark.svg`, `logo-full-light.svg`, `logo-full-dark.svg`, `favicon.svg`, `favicon.ico` |
 
 ---
