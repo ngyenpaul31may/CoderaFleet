@@ -198,6 +198,23 @@
 
     window.addEventListener("scroll", onScroll, { passive: true });
     onScroll();
+
+    // Ensure anchor nav links always scroll accurately even if hash is unchanged
+    document.querySelectorAll('a[href^="#"]').forEach((link) => {
+      link.addEventListener("click", (e) => {
+        const hash = link.getAttribute("href");
+        if (!hash || hash === "#" || link.hasAttribute("data-open-demo")) return;
+        const target = document.querySelector(hash);
+        if (!target) return;
+        e.preventDefault();
+        closeAllDropdowns();
+        const headerH = header ? header.offsetHeight : 68;
+        const top =
+          target.getBoundingClientRect().top + window.scrollY - headerH;
+        window.scrollTo({ top: Math.max(0, Math.round(top)), behavior: "smooth" });
+        history.replaceState(null, "", hash);
+      });
+    });
   }
 
   /* -----------------------------------------------------------------------

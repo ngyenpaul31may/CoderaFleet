@@ -128,7 +128,7 @@
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: calc(var(--header-height) + 16px);
+  scroll-padding-top: var(--header-height);
   -webkit-text-size-adjust: 100%;
 }
 
@@ -888,6 +888,15 @@ blockquote {
    5. Results that speak for themselves
    ========================================================================== */
 
+#results {
+  min-height: calc(100vh - var(--header-height));
+  min-height: calc(100svh - var(--header-height));
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 40px 0 48px;
+}
+
 .results-title {
   max-width: 440px;
   margin: 0 auto;
@@ -895,8 +904,8 @@ blockquote {
 
 .results-card {
   max-width: 1040px;
-  margin: 44px auto 0;
-  padding: 44px 56px 32px;
+  margin: 26px auto 0;
+  padding: 34px 48px 24px;
   border-radius: var(--radius-lg);
   background-color: var(--bg-surface);
   border: 1px solid var(--border-subtle);
@@ -959,12 +968,13 @@ blockquote {
 
 /* SVG Chart */
 .results-chart-wrap {
-  margin-top: 26px;
+  margin-top: 16px;
 }
 
 .results-chart {
   display: block;
   width: 100%;
+  max-height: 220px;
   height: auto;
   overflow: visible;
 }
@@ -1019,7 +1029,7 @@ blockquote {
   align-items: center;
   justify-content: center;
   gap: 10px;
-  margin-top: 26px;
+  margin-top: 20px;
 }
 
 .case-logo-btn {
@@ -1067,44 +1077,50 @@ blockquote {
    ========================================================================== */
 
 .compat-grid {
-  max-width: var(--content-max);
+  max-width: 1080px;
   margin: 0 auto;
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-  gap: 56px;
+  gap: 68px;
   align-items: center;
 }
 
 .compat-title {
-  max-width: 360px;
-  margin-bottom: 34px;
+  max-width: 420px;
+  font-size: clamp(2.15rem, 3.6vw, 2.95rem);
+  margin-bottom: 38px;
 }
 
 .compat-list {
   display: flex;
   flex-direction: column;
-  gap: 24px;
+  gap: 28px;
 }
 
 .compat-item {
   display: flex;
   align-items: flex-start;
-  gap: 14px;
+  gap: 16px;
 }
 
 .compat-icon {
   flex-shrink: 0;
-  width: 22px;
-  height: 22px;
-  margin-top: 1px;
+  width: 24px;
+  height: 24px;
+  margin-top: 2px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
   color: var(--text-primary);
 }
 
+.compat-icon svg {
+  width: 22px;
+  height: 22px;
+}
+
 .compat-item h3 {
-  font-size: 15px;
+  font-size: 17px;
   font-weight: 600;
   line-height: 1.35;
   letter-spacing: -0.015em;
@@ -1112,9 +1128,9 @@ blockquote {
 }
 
 .compat-item p {
-  margin-top: 5px;
-  font-size: 13.5px;
-  line-height: 1.56;
+  margin-top: 6px;
+  font-size: 14.8px;
+  line-height: 1.6;
   color: var(--text-secondary);
 }
 
